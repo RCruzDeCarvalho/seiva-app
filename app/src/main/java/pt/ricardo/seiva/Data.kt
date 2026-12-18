@@ -2,7 +2,10 @@ package pt.ricardo.seiva
 
 import org.json.JSONArray
 import org.json.JSONObject
+import java.text.Normalizer
+import java.time.DayOfWeek
 import java.time.LocalDate
+import java.time.temporal.TemporalAdjusters
 
 /** Os três grandes temas. Cada um tem a sua cor e o seu desenho de fundo. */
 enum class Tema(val chave: String, val nome: String) {
@@ -48,6 +51,24 @@ object Leitor {
             runCatching { out += item(arr.getJSONObject(i)) }
         }
         return out
+    }
+
+    /**
+     * Junta as novidades acabadas de chegar à biblioteca que já está no telemóvel.
+     * Nada se apaga. Um cartão com o mesmo id é actualizado. Devolve o JSON da biblioteca.
+     */
+    fun mesclar(atual: String?, novo: String): String {
+        val mapa = LinkedHashMap<String, JSONObject>()
+        fun juntar(texto: String?) {
+            val arr = runCatching { JSONObject(texto!!).optJSONArray("itens") }.getOrNull() ?: return
+            for (i in 0 until arr.length()) {
+                val o = arr.optJSONObject(i) ?: continue
+                if (runCatching { item(o) }.isSuccess) mapa[o.getString("id")] = o
+            }
+        }
+        juntar(atual)
+        juntar(novo)
+        return JSONObject().put("itens", JSONArray(mapa.values.toList())).toString()
     }
 
     private fun item(o: JSONObject): Item {
@@ -109,6 +130,47 @@ object Selecao {
     fun arquivo(todos: List<Item>, hoje: List<Item>): List<Item> {
         val ids = hoje.map { it.id }.toSet()
         return todos.filter { it.id !in ids }.sortedWith(compareByDescending<Item> { it.data }.thenBy { it.id })
+    }
+}
+
+/** Uma semana (de segunda a domingo) de cartões já arrumados. */
+data class Semana(val inicio: LocalDate, val itens: List<Item>) {
+    val fim: LocalDate get() = inicio.plusDays(6)
+}
+
+object Semanas {
+    fun inicioDe(dia: LocalDate): LocalDate = dia.with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY))
+
+    /** Da mais recente para a mais antiga. Dentro de cada semana, o dia mais recente primeiro. */
+    fun agrupar(itens: List<Item>): List<Semana> =
+        itens.groupBy { inicioDe(it.data) }
+            .map { (ini, lista) -> Semana(ini, lista.sortedWith(compareByDescending<Item> { it.data }.thenBy { it.id })) }
+            .sortedByDescending { it.inicio }
+}
+
+/** Pesquisa sem se preocupar com maiúsculas nem acentos. Todas as palavras têm de aparecer. */
+object Pesquisa {
+    private val MARCAS = Regex("\\p{InCombiningDiacriticalMarks}+")
+
+    fun normalizar(texto: String): String =
+        MARCAS.replace(Normalizer.normalize(texto, Normalizer.Form.NFD), "").lowercase().trim()
+
+    private fun palheiro(i: Item): String = normalizar(
+        listOf(
+            i.titulo, i.resumo, i.gancho, i.tema.nome, i.pergunta, i.resposta,
+            i.pontos.joinToString(" ") { it.titulo + " " + it.texto },
+            i.passos.joinToString(" ") { it.rotulo },
+            i.numero?.let { it.valor + " " + it.legenda }.orEmpty(),
+            i.fonte?.let { it.revista + " " + it.doi }.orEmpty()
+        ).joinToString(" ")
+    )
+
+    fun filtrar(todos: List<Item>, consulta: String, tema: Tema?): List<Item> {
+        val palavras = normalizar(consulta).split(Regex("\\s+")).filter { it.isNotBlank() }
+        return todos
+            .filter { tema == null || it.tema == tema }
+            .filter { i -> palavras.isEmpty() || palheiro(i).let { h -> palavras.all { it in h } } }
+            .sortedWith(compareByDescending<Item> { it.data }.thenBy { it.id })
     }
 }
 

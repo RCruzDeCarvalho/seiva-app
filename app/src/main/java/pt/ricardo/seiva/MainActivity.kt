@@ -141,7 +141,9 @@ fun SeivaApp(armazem: Armazem) {
                             onResponder = { item, lembrei -> mudarProgresso(prog.responder(item.id, lembrei, hoje)) },
                             reduzido = reduzido
                         )
-                        else -> EcraArquivo(arquivo, prog.feitos) { aberto = it.id }
+                        else -> EcraArquivo(
+                            todos = itens, arquivo = arquivo, hoje = hoje, feitos = prog.feitos
+                        ) { aberto = it.id }
                     }
                 }
             }

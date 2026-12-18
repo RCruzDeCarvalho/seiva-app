@@ -90,3 +90,48 @@ class DadosTest {
         assertEquals(Progresso(), Progresso.deJson(null))
     }
 }
+
+class ArquivoTest {
+    private val seg = LocalDate.of(2026, 12, 14) // segunda-feira
+
+    private fun item(id: String, dia: LocalDate, titulo: String = "T$id", resumo: String = "r", tema: Tema = Tema.BOTANICA) = Item(
+        id, dia, tema, titulo, resumo, emptyList(), null, emptyList(), "g", "P?", "R", null, null, false
+    )
+
+    @Test fun semanasComecamNaSegundaEVaoDaMaisRecenteParaAMaisAntiga() {
+        val todos = listOf(
+            item("dom", seg.plusDays(6)), item("seg", seg), item("antes", seg.minusDays(1)), item("muito", seg.minusDays(20))
+        )
+        val s = Semanas.agrupar(todos)
+        assertEquals(3, s.size)
+        assertEquals(seg, s[0].inicio)
+        assertEquals(listOf("dom", "seg"), s[0].itens.map { it.id })
+        assertEquals(seg.minusDays(7), s[1].inicio)
+        assertEquals(seg.plusDays(6), s[0].fim)
+        assertEquals(seg, Semanas.inicioDe(seg.plusDays(6)))
+        assertEquals(seg.plusDays(7), Semanas.inicioDe(seg.plusDays(7)))
+    }
+
+    @Test fun pesquisaIgnoraAcentosEMaiusculasEExigeTodasAsPalavras() {
+        val a = item("a", seg, titulo = "Desseca\u00e7\u00e3o em br\u00edofitas", resumo = "Musgos que secam")
+        val b = item("b", seg.minusDays(1), titulo = "Estomas e luz", tema = Tema.FISIOLOGIA)
+        val todos = listOf(b, a)
+        assertEquals(listOf("a"), Pesquisa.filtrar(todos, "DESSECACAO", null).map { it.id })
+        assertEquals(listOf("a"), Pesquisa.filtrar(todos, "briofitas musgos", null).map { it.id })
+        assertEquals(emptyList<String>(), Pesquisa.filtrar(todos, "briofitas estomas", null).map { it.id })
+        assertEquals(listOf("b"), Pesquisa.filtrar(todos, "", Tema.FISIOLOGIA).map { it.id })
+        assertEquals(listOf("a", "b"), Pesquisa.filtrar(todos, "  ", null).map { it.id })
+    }
+
+    @Test fun bibliotecaNuncaPerdeCartoesAntigos() {
+        fun json(vararg ids: String) = """{"itens":[""" + ids.joinToString(",") {
+            """{"id":"$it","data":"2026-12-18","titulo":"T $it"}"""
+        } + "]}"
+        val primeira = Leitor.mesclar(null, json("a", "b"))
+        val segunda = Leitor.mesclar(primeira, json("b", "c")) // o servidor já só tem os dias recentes
+        assertEquals(listOf("a", "b", "c"), Leitor.itens(segunda).map { it.id })
+        val actualizado = Leitor.mesclar(segunda, """{"itens":[{"id":"a","data":"2026-12-18","titulo":"Novo"}]}""")
+        assertEquals("Novo", Leitor.itens(actualizado).first { it.id == "a" }.titulo)
+        assertEquals(3, Leitor.itens(Leitor.mesclar(segunda, "lixo")).size)
+    }
+}

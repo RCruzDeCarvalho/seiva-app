@@ -14,7 +14,7 @@ e **nunca** deve ser editado à mão sem validar o JSON.
   ponto e vírgula nos textos.
 - **Nunca inventar** resultados, números, revistas ou DOI. Só entra o que foi lido
   no resumo ou no texto do artigo. Se o artigo é só pré-publicação (bioRxiv), dizê-lo em `fonte.revista`.
-- Manter só os últimos 21 dias de itens. Os mais antigos saem.
+- Manter neste ficheiro só os últimos 14 dias. Os mais antigos saem daqui, mas a app guarda tudo no telemóvel (arquivo e pesquisa), por isso nunca se perde nada.
 
 ## Estrutura
 

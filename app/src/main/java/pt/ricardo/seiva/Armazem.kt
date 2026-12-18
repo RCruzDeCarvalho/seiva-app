@@ -22,11 +22,11 @@ class Armazem(context: Context) {
 
     fun ultimaAtualizacao(): Long = prefs.getLong("atualizado_em", 0L)
 
-    /** Cartões guardados da última vez. Sem rede, ou na primeira vez, usa os cartões de exemplo. */
+    /** A biblioteca completa no telemóvel. Sem nada guardado, usa os cartões de exemplo. */
     fun lerItens(): List<Item> {
-        val cache = prefs.getString("cache", null)
-        val deCache = if (cache.isNullOrBlank()) emptyList() else Leitor.itens(cache)
-        if (deCache.isNotEmpty()) return deCache
+        val biblioteca = prefs.getString("biblioteca", null)
+        val guardados = if (biblioteca.isNullOrBlank()) emptyList() else Leitor.itens(biblioteca)
+        if (guardados.isNotEmpty()) return guardados
         val exemplo = runCatching {
             ctx.assets.open("novidades_exemplo.json").bufferedReader().use { it.readText() }
         }.getOrDefault("")
@@ -37,7 +37,9 @@ class Armazem(context: Context) {
     suspend fun atualizar(): Boolean = withContext(Dispatchers.IO) {
         val texto = descarregar() ?: return@withContext false
         if (Leitor.itens(texto).isEmpty()) return@withContext false
-        prefs.edit().putString("cache", texto).putLong("atualizado_em", System.currentTimeMillis()).apply()
+        // Junta ao que já existe, para o arquivo e a pesquisa nunca perderem cartões antigos
+        val junto = Leitor.mesclar(prefs.getString("biblioteca", null), texto)
+        prefs.edit().putString("biblioteca", junto).putLong("atualizado_em", System.currentTimeMillis()).apply()
         true
     }
 

@@ -16,6 +16,18 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -551,51 +563,163 @@ private fun CartaoPergunta(item: Item, reduzido: Boolean, onResponder: (Boolean)
 
 // ───────────────────────── ARQUIVO ─────────────────────────
 
+private fun Semana.titulo(hoje: LocalDate): String {
+    val esta = Semanas.inicioDe(hoje)
+    return when (inicio) {
+        esta -> "Esta semana"
+        esta.minusWeeks(1) -> "Semana passada"
+        else -> "${inicio.curto()} a ${fim.curto()}"
+    }
+}
+
 @Composable
-fun EcraArquivo(itens: List<Item>, feitos: Set<String>, onAbrir: (Item) -> Unit) {
-    Column(Modifier.fillMaxSize()) {
-        Cabecalho("Arquivo", "Dias anteriores. Sem pressa, sem atrasos.")
-        if (itens.isEmpty()) {
-            EstadoVazio("O arquivo está vazio.", "As novidades de dias anteriores ficam aqui, para quando apetecer.")
-            return@Column
+private fun LinhaNovidade(item: Item, feito: Boolean, mostrarData: Boolean, onAbrir: () -> Unit) {
+    val c = item.tema.cores(isSystemInDarkTheme())
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .heightIn(min = 64.dp)
+            .clickable(role = Role.Button, onClick = onAbrir)
+            .padding(horizontal = 20.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Box(
+            Modifier
+                .size(12.dp)
+                .clip(CircleShape)
+                .background(c.forte)
+        )
+        Column(Modifier.weight(1f).padding(start = 14.dp)) {
+            Text(item.titulo, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onBackground)
+            Text(
+                if (mostrarData) "${item.tema.nome} · ${item.data.curto()}" else item.tema.nome,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
         }
-        val grupos = itens.groupBy { it.data }.toList().sortedByDescending { it.first }
-        LazyColumn(
-            Modifier.fillMaxSize(),
-            contentPadding = androidx.compose.foundation.layout.PaddingValues(bottom = 24.dp)
+        if (feito) {
+            Icon(Icons.Filled.Check, contentDescription = "Feito", tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(20.dp))
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun EcraArquivo(
+    todos: List<Item>,
+    arquivo: List<Item>,
+    hoje: LocalDate,
+    feitos: Set<String>,
+    onAbrir: (Item) -> Unit
+) {
+    var consulta by rememberSaveable { mutableStateOf("") }
+    var temaChave by rememberSaveable { mutableStateOf("") }
+    var viradas by rememberSaveable { mutableStateOf("") }   // semanas em que a pessoa trocou aberta/fechada
+    val foco = LocalFocusManager.current
+    val tema = Tema.entries.firstOrNull { it.chave == temaChave }
+    val aProcurar = consulta.isNotBlank() || tema != null
+
+    Column(Modifier.fillMaxSize()) {
+        Cabecalho("Arquivo", "Tudo o que já viste, arrumado por semana.")
+        OutlinedTextField(
+            value = consulta,
+            onValueChange = { consulta = it },
+            singleLine = true,
+            placeholder = { Text("Procurar, por exemplo estomas") },
+            leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
+            trailingIcon = {
+                if (consulta.isNotBlank()) {
+                    IconButton(onClick = { consulta = "" }) {
+                        Icon(Icons.Filled.Close, contentDescription = "Limpar a pesquisa")
+                    }
+                }
+            },
+            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+            keyboardActions = KeyboardActions(onSearch = { foco.clearFocus() }),
+            shape = RoundedCornerShape(16.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 16.dp)
+        )
+        Row(
+            Modifier
+                .horizontalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp, vertical = 8.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            grupos.forEach { (dia, doDia) ->
-                item(key = "dia-$dia") {
+            Tema.entries.forEach { t ->
+                FilterChip(
+                    selected = tema == t,
+                    onClick = { temaChave = if (tema == t) "" else t.chave },
+                    label = { Text(t.nome) },
+                    modifier = Modifier.heightIn(min = 48.dp)
+                )
+            }
+        }
+
+        if (aProcurar) {
+            val achados = remember(todos, consulta, tema) { Pesquisa.filtrar(todos, consulta, tema) }
+            if (achados.isEmpty()) {
+                EstadoVazio("Não encontrei nada.", "Experimenta uma palavra mais curta ou sem acentos, ou tira o filtro do tema.")
+                return@Column
+            }
+            LazyColumn(Modifier.fillMaxSize(), contentPadding = androidx.compose.foundation.layout.PaddingValues(bottom = 24.dp)) {
+                item(key = "contagem") {
                     Text(
-                        dia.longo(),
+                        if (achados.size == 1) "1 resultado" else "${achados.size} resultados",
                         style = MaterialTheme.typography.titleSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 4.dp)
+                        modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 4.dp)
                     )
                 }
-                items(doDia, key = { it.id }) { item ->
-                    val c = item.tema.cores(isSystemInDarkTheme())
+                items(achados, key = { it.id }) { item ->
+                    LinhaNovidade(item, item.id in feitos, mostrarData = true) { onAbrir(item) }
+                }
+            }
+            return@Column
+        }
+
+        if (arquivo.isEmpty()) {
+            EstadoVazio("O arquivo está vazio.", "As novidades de dias anteriores ficam aqui, arrumadas por semana, para quando apetecer.")
+            return@Column
+        }
+        val semanas = remember(arquivo) { Semanas.agrupar(arquivo) }
+        val estaSemana = Semanas.inicioDe(hoje)
+        val viradasLista = viradas.split(",").filter { it.isNotBlank() }.toSet()
+        LazyColumn(Modifier.fillMaxSize(), contentPadding = androidx.compose.foundation.layout.PaddingValues(bottom = 24.dp)) {
+            semanas.forEach { semana ->
+                val chave = semana.inicio.toString()
+                // A semana corrente começa aberta. As anteriores já foram arrumadas e começam fechadas.
+                val aberta = (semana.inicio == estaSemana) != (chave in viradasLista)
+                item(key = "semana-$chave") {
                     Row(
                         Modifier
                             .fillMaxWidth()
-                            .heightIn(min = 64.dp)
-                            .clickable(role = Role.Button) { onAbrir(item) }
-                            .padding(horizontal = 20.dp, vertical = 10.dp),
+                            .heightIn(min = 56.dp)
+                            .clickable(role = Role.Button) {
+                                viradas = (if (chave in viradasLista) viradasLista - chave else viradasLista + chave).joinToString(",")
+                            }
+                            .padding(horizontal = 20.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Box(
-                            Modifier
-                                .size(12.dp)
-                                .clip(CircleShape)
-                                .background(c.forte)
+                        Column(Modifier.weight(1f)) {
+                            Text(semana.titulo(hoje), style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.onBackground)
+                            Text(
+                                if (semana.itens.size == 1) "1 novidade" else "${semana.itens.size} novidades",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                        Icon(
+                            if (aberta) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
+                            contentDescription = if (aberta) "Fechar a semana" else "Abrir a semana",
+                            tint = MaterialTheme.colorScheme.onSurfaceVariant
                         )
-                        Column(Modifier.weight(1f).padding(start = 14.dp)) {
-                            Text(item.titulo, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onBackground)
-                            Text(item.tema.nome, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        }
-                        if (item.id in feitos) {
-                            Icon(Icons.Filled.Check, contentDescription = "Feito", tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(20.dp))
-                        }
+                    }
+                }
+                if (aberta) {
+                    items(semana.itens, key = { it.id }) { item ->
+                        LinhaNovidade(item, item.id in feitos, mostrarData = true) { onAbrir(item) }
                     }
                 }
             }
