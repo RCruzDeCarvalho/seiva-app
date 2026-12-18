@@ -20,6 +20,12 @@ class Armazem(context: Context) {
         prefs.edit().putString("progresso", p.paraJson()).apply()
     }
 
+    fun lerCaderneta(): Caderneta = Caderneta.deJson(prefs.getString("caderneta", null))
+
+    fun guardarCaderneta(c: Caderneta) {
+        prefs.edit().putString("caderneta", c.paraJson()).apply()
+    }
+
     fun ultimaAtualizacao(): Long = prefs.getLong("atualizado_em", 0L)
 
     /** A biblioteca completa no telemóvel. Sem nada guardado, usa os cartões de exemplo. */

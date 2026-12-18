@@ -8,6 +8,7 @@
       "exemplo": true,
       "titulo": "Estomas, as portas da folha",
       "resumo": "Abrem para entrar CO₂ e fecham para poupar água. A planta está sempre a negociar entre as duas coisas.",
+      "sintese": "Com luz, as células-guarda juntam solutos e enchem-se de água. Ficam túrgidas e o poro abre. O mesmo poro que deixa entrar CO₂ para a fotossíntese deixa sair vapor de água. Quando falta água, a hormona ácido abscísico manda fechar os poros.",
       "passos": [
         {"icone": "sol", "rotulo": "Há luz"},
         {"icone": "gota", "rotulo": "Células-guarda enchem"},
@@ -15,14 +16,14 @@
         {"icone": "nuvem", "rotulo": "Entra CO₂"}
       ],
       "numero": null,
-      "pontos": [
-        {"titulo": "O que acontece", "texto": "Com luz, as células-guarda juntam solutos e enchem-se de água. Ficam túrgidas e o poro abre."},
-        {"titulo": "O preço", "texto": "O mesmo poro que deixa entrar CO₂ para a fotossíntese deixa sair vapor de água."},
-        {"titulo": "Quando falta água", "texto": "A hormona ácido abscísico (ABA) manda fechar os poros."}
+      "metodos": ["Medição de trocas gasosas na folha", "Microscopia de epidermes"],
+      "lacunas": ["Pouco se sabe sobre a velocidade de fecho em muitas espécies de ambientes extremos"],
+      "ideias": [
+        "Comparar a velocidade de fecho dos estomas entre espécies de ambientes secos e húmidos",
+        "Ver como a fluorescência da clorofila acompanha o fecho dos estomas durante um stress hídrico"
       ],
-      "gancho": "Poro aberto bebe CO₂ e perde água. Poro fechado poupa água e passa fome.",
-      "pergunta": "Que hormona manda fechar os estomas quando falta água?",
-      "resposta": "O ácido abscísico (ABA).",
+      "autores": "",
+      "instituicoes": [],
       "fonte": null,
       "imagem_url": null
     },
@@ -33,6 +34,7 @@
       "exemplo": true,
       "titulo": "Musgos que secam e voltam à vida",
       "resumo": "Muitas briófitas não fogem à seca. Deixam-se secar quase por completo e fazem uma pausa.",
+      "sintese": "Em vez de evitarem a seca, perdem quase toda a água das células e entram em pausa. Protegem as células com açúcares e proteínas protectoras e reparam os danos quando a água volta. É um modelo para perceber como as plantas podem aguentar climas mais secos.",
       "passos": [
         {"icone": "sol", "rotulo": "Seca"},
         {"icone": "tempo", "rotulo": "Metabolismo em pausa"},
@@ -40,14 +42,14 @@
         {"icone": "sobe", "rotulo": "Retoma"}
       ],
       "numero": null,
-      "pontos": [
-        {"titulo": "O que acontece", "texto": "Em vez de evitarem a seca, perdem quase toda a água das células e entram em pausa."},
-        {"titulo": "Como sobrevivem", "texto": "Protegem as células com açúcares e proteínas protectoras e reparam os danos quando a água volta."},
-        {"titulo": "Porque interessa", "texto": "É um modelo para perceber como as plantas podem aguentar climas mais secos."}
+      "metodos": ["Ciclos de dessecação e rehidratação", "Fluorescência da clorofila para medir a recuperação"],
+      "lacunas": ["Falta perceber que parte da protecção é constitutiva e que parte é induzida"],
+      "ideias": [
+        "Comparar a recuperação após dessecação rápida e lenta na mesma espécie",
+        "Testar se a exposição prévia a luz forte muda a velocidade de recuperação"
       ],
-      "gancho": "Não resistem à seca. Fazem uma pausa.",
-      "pergunta": "O que acontece ao metabolismo de um musgo tolerante quando seca por completo?",
-      "resposta": "Pára, em pausa, e retoma quando a água volta.",
+      "autores": "",
+      "instituicoes": [],
       "fonte": null,
       "imagem_url": null
     },
@@ -58,6 +60,7 @@
       "exemplo": true,
       "titulo": "O oxigénio que respiramos veio da fotossíntese",
       "resumo": "Foram seres minúsculos, as cianobactérias, que começaram a encher a atmosfera de oxigénio.",
+      "sintese": "As cianobactérias fizeram fotossíntese durante muito tempo e o oxigénio foi-se acumulando. Isso mudou a química do planeta e abriu caminho a organismos que dependem do oxigénio.",
       "passos": [
         {"icone": "celula", "rotulo": "Cianobactérias"},
         {"icone": "sol", "rotulo": "Luz e água"},
@@ -65,13 +68,11 @@
         {"icone": "floresta", "rotulo": "Vida complexa"}
       ],
       "numero": {"valor": "≈ 2,4 mil milhões de anos", "legenda": "quando o oxigénio começou a acumular-se na atmosfera"},
-      "pontos": [
-        {"titulo": "O que aconteceu", "texto": "As cianobactérias fizeram fotossíntese durante muito tempo e o oxigénio foi-se acumulando."},
-        {"titulo": "Porque interessa", "texto": "Mudou a química do planeta e abriu caminho a organismos que dependem do oxigénio."}
-      ],
-      "gancho": "Cada respiração tem uma dívida com a fotossíntese.",
-      "pergunta": "Que seres começaram a encher a atmosfera de oxigénio?",
-      "resposta": "As cianobactérias, com a fotossíntese.",
+      "metodos": [],
+      "lacunas": [],
+      "ideias": [],
+      "autores": "",
+      "instituicoes": [],
       "fonte": null,
       "imagem_url": null
     }
