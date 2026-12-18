@@ -9,12 +9,14 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.filled.ArrowDownward
 import androidx.compose.material.icons.filled.Air
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.Biotech
@@ -182,42 +184,71 @@ fun CartaoVisual(item: Item, grande: Boolean, modifier: Modifier = Modifier) {
                 }
             }
             if (item.passos.isNotEmpty()) {
-                Row(
-                    Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.Top
-                ) {
-                    item.passos.forEachIndexed { i, p ->
-                        if (i > 0) {
-                            Icon(
-                                Icons.AutoMirrored.Filled.ArrowForward,
-                                contentDescription = null,
-                                tint = c.forte.copy(alpha = 0.7f),
-                                modifier = Modifier
-                                    .padding(top = circulo / 2 - 10.dp)
-                                    .size(20.dp)
-                            )
-                        }
-                        Column(
-                            Modifier.weight(1f),
-                            horizontalAlignment = Alignment.CenterHorizontally
-                        ) {
-                            Box(
-                                Modifier
-                                    .size(circulo)
-                                    .clip(CircleShape)
-                                    .background(c.forte.copy(alpha = 0.18f)),
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Icon(iconePara(p.icone), contentDescription = null, tint = c.forte, modifier = Modifier.size(icone))
+                // Poucos passos e rótulos curtos cabem lado a lado. Caso contrário, em coluna,
+                // para nenhuma palavra ser cortada a meio.
+                val emLinha = item.passos.size <= 3 && item.passos.all { p -> p.rotulo.length <= 12 }
+                if (emLinha) {
+                    Row(
+                        Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.Top
+                    ) {
+                        item.passos.forEachIndexed { i, p ->
+                            if (i > 0) {
+                                Icon(
+                                    Icons.AutoMirrored.Filled.ArrowForward,
+                                    contentDescription = null,
+                                    tint = c.forte.copy(alpha = 0.7f),
+                                    modifier = Modifier
+                                        .padding(top = circulo / 2 - 10.dp)
+                                        .size(20.dp)
+                                )
                             }
-                            Text(
-                                p.rotulo,
-                                color = c.sobreSuave,
-                                textAlign = TextAlign.Center,
-                                style = MaterialTheme.typography.labelLarge,
-                                modifier = Modifier.padding(top = 8.dp, start = 2.dp, end = 2.dp)
-                            )
+                            Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                                Box(
+                                    Modifier.size(circulo).clip(CircleShape).background(c.forte.copy(alpha = 0.18f)),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    Icon(iconePara(p.icone), contentDescription = null, tint = c.forte, modifier = Modifier.size(icone))
+                                }
+                                Text(
+                                    p.rotulo,
+                                    color = c.sobreSuave,
+                                    textAlign = TextAlign.Center,
+                                    style = MaterialTheme.typography.labelLarge,
+                                    modifier = Modifier.padding(top = 8.dp, start = 2.dp, end = 2.dp)
+                                )
+                            }
+                        }
+                    }
+                } else {
+                    val pequeno = 44.dp
+                    Column(Modifier.fillMaxWidth()) {
+                        item.passos.forEachIndexed { i, p ->
+                            if (i > 0) {
+                                Box(Modifier.width(pequeno), contentAlignment = Alignment.Center) {
+                                    Icon(
+                                        Icons.Filled.ArrowDownward,
+                                        contentDescription = null,
+                                        tint = c.forte.copy(alpha = 0.7f),
+                                        modifier = Modifier.padding(vertical = 2.dp).size(18.dp)
+                                    )
+                                }
+                            }
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Box(
+                                    Modifier.size(pequeno).clip(CircleShape).background(c.forte.copy(alpha = 0.18f)),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    Icon(iconePara(p.icone), contentDescription = null, tint = c.forte, modifier = Modifier.size(22.dp))
+                                }
+                                Text(
+                                    p.rotulo,
+                                    color = c.sobreSuave,
+                                    style = MaterialTheme.typography.titleSmall,
+                                    modifier = Modifier.padding(start = 14.dp).weight(1f)
+                                )
+                            }
                         }
                     }
                 }
