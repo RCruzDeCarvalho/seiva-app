@@ -1,1 +1,106 @@
-{"atualizado": "", "itens": []}
+{
+  "atualizado": "2026-12-18",
+  "itens": [
+    {
+      "id": "2026-12-18-1",
+      "data": "2026-12-18",
+      "tema": "fisiologia",
+      "titulo": "Arbusto do deserto desliga o PSII só enquanto aperta o sol",
+      "resumo": "Em seca e luz forte, Tetraena mongolica baixa o rendimento do PSII ao meio-dia e recupera ao fim do dia, sem deixar de fixar carbono.",
+      "sintese": "Os autores cultivaram plântulas de dois anos ao longo de um gradiente de humidade do solo. Mediram trocas gasosas, curvas de luz e a fluorescência da clorofila (OJIP). A fotossíntese máxima teve um óptimo a meio do gradiente. O Fv/Fm caiu ao meio-dia e recuperou ao fim do dia, com mais dissipação térmica e sem perda de centros de reacção. A fotossíntese líquida manteve-se positiva, e o CO2 intercelular subiu, o que aponta para limitações não estomáticas.",
+      "passos": [
+        {
+          "icone": "sol",
+          "rotulo": "Luz forte e seca"
+        },
+        {
+          "icone": "calor",
+          "rotulo": "Dissipação térmica"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "PSII recupera"
+        }
+      ],
+      "numero": {
+        "valor": "22,7 %",
+        "legenda": "humidade do solo em que a fotossíntese máxima foi mais alta"
+      },
+      "metodos": [
+        "Tetraena mongolica, plântulas de 2 anos",
+        "Gradiente de humidade do solo de 5,5 a 35,7 %",
+        "Trocas gasosas e curvas de luz",
+        "Transientes OJIP de fluorescência da clorofila"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Comparar esta descida reversível do Fv/Fm com a de briófitas durante a dessecação e a reidratação",
+        "Testar se a dissipação térmica medida por OJIP separa espécies tolerantes de sensíveis num gradiente de seca"
+      ],
+      "autores": "Wei N, Ye X, Cui Q et al.",
+      "instituicoes": [
+        "Institute of Botany, Chinese Academy of Sciences",
+        "University of Chinese Academy of Sciences"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Reversible PSII downregulation and low-level carbon assimilation support the persistence of Tetraena mongolica in drought and high-light desert habitats",
+        "revista": "Plant Physiology and Biochemistry",
+        "ano": 2026,
+        "doi": "10.1016/j.plaphy.2026.112059",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-18-2",
+      "data": "2026-12-18",
+      "tema": "botanica",
+      "titulo": "Calor antes da seca marca o pinheiro-bravo mais do que o inverso",
+      "resumo": "Em Pinus pinaster, a ordem em que chegam o calor e a seca muda a aclimatação molecular das plântulas.",
+      "sintese": "Os autores expuseram plântulas de duas proveniências a seca seguida de calor e a calor seguido de seca. Seguiram fotossíntese, estado hídrico, pigmentos e dano oxidativo, e ainda o proteoma e o metaboloma. Com calor primeiro, a marca do calor manteve-se e a seca pouco a alterou. Estas plântulas mantiveram o arrefecimento por transpiração e acumularam proteínas de choque térmico e de fotoprotecção. Com seca primeiro, houve mais dano visível e mais enzimas ligadas ao equilíbrio redox.",
+      "passos": [
+        {
+          "icone": "calor",
+          "rotulo": "Calor primeiro"
+        },
+        {
+          "icone": "agua",
+          "rotulo": "Seca depois"
+        },
+        {
+          "icone": "planta",
+          "rotulo": "Marca persiste"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Pinus pinaster, duas proveniências de aridez diferente",
+        "Fotossíntese, pigmentos e dano oxidativo em cinco momentos",
+        "Proteómica e metabolómica integradas"
+      ],
+      "lacunas": [
+        "Os autores defendem que a ordem dos stresses deve ser considerada de forma explícita em estudos de stress combinado"
+      ],
+      "ideias": [
+        "Aplicar o desenho calor-seca e seca-calor a briófitas e medir a recuperação da fluorescência da clorofila",
+        "Ver se a proveniência mais árida de outras espécies também reprograma o metaboloma mais depressa"
+      ],
+      "autores": "López-Hidalgo C, Lamelas L, Pascual J et al.",
+      "instituicoes": [
+        "Biodiversity Research Institute (CSIC-University of Oviedo)",
+        "University of Oviedo",
+        "University of Turku"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "The order of heat and drought exposure reshapes molecular acclimation in Pinus pinaster",
+        "revista": "Journal of Integrative Plant Biology",
+        "ano": 2026,
+        "doi": "10.1111/jipb.70471",
+        "url": ""
+      },
+      "imagem_url": null
+    }
+  ]
+}
