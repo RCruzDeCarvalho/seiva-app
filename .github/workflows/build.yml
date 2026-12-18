@@ -1,0 +1,47 @@
+name: Compilar APK
+
+on:
+  push:
+    branches: [main]
+    # As novidades diárias não geram uma versão nova da app
+    paths-ignore:
+      - "dados/**"
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Testes e compilação
+        # O Maven Central às vezes responde "demasiados pedidos": tenta até três vezes
+        run: for i in 1 2 3; do gradle testDebugUnitTest assembleDebug --stacktrace && exit 0; sleep 45; done; exit 1
+
+      - name: Renomear APK
+        id: ver
+        run: |
+          V=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
+          echo "name=$V" >> "$GITHUB_OUTPUT"
+          cp app/build/outputs/apk/debug/app-debug.apk "seiva-v$V.apk"
+
+      - name: Publicar versão
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.ver.outputs.name }}-${{ github.run_number }}
+          name: Seiva ${{ steps.ver.outputs.name }}
+          files: seiva-v*.apk
+          make_latest: true

@@ -1,0 +1,79 @@
+{
+  "atualizado": "2026-12-18",
+  "itens": [
+    {
+      "id": "exemplo-1",
+      "data": "2026-12-18",
+      "tema": "fisiologia",
+      "exemplo": true,
+      "titulo": "Estomas, as portas da folha",
+      "resumo": "Abrem para entrar CO₂ e fecham para poupar água. A planta está sempre a negociar entre as duas coisas.",
+      "passos": [
+        {"icone": "sol", "rotulo": "Há luz"},
+        {"icone": "gota", "rotulo": "Células-guarda enchem"},
+        {"icone": "olho", "rotulo": "Poro abre"},
+        {"icone": "nuvem", "rotulo": "Entra CO₂"}
+      ],
+      "numero": null,
+      "pontos": [
+        {"titulo": "O que acontece", "texto": "Com luz, as células-guarda juntam solutos e enchem-se de água. Ficam túrgidas e o poro abre."},
+        {"titulo": "O preço", "texto": "O mesmo poro que deixa entrar CO₂ para a fotossíntese deixa sair vapor de água."},
+        {"titulo": "Quando falta água", "texto": "A hormona ácido abscísico (ABA) manda fechar os poros."}
+      ],
+      "gancho": "Poro aberto bebe CO₂ e perde água. Poro fechado poupa água e passa fome.",
+      "pergunta": "Que hormona manda fechar os estomas quando falta água?",
+      "resposta": "O ácido abscísico (ABA).",
+      "fonte": null,
+      "imagem_url": null
+    },
+    {
+      "id": "exemplo-2",
+      "data": "2026-12-18",
+      "tema": "botanica",
+      "exemplo": true,
+      "titulo": "Musgos que secam e voltam à vida",
+      "resumo": "Muitas briófitas não fogem à seca. Deixam-se secar quase por completo e fazem uma pausa.",
+      "passos": [
+        {"icone": "sol", "rotulo": "Seca"},
+        {"icone": "tempo", "rotulo": "Metabolismo em pausa"},
+        {"icone": "agua", "rotulo": "Volta a água"},
+        {"icone": "sobe", "rotulo": "Retoma"}
+      ],
+      "numero": null,
+      "pontos": [
+        {"titulo": "O que acontece", "texto": "Em vez de evitarem a seca, perdem quase toda a água das células e entram em pausa."},
+        {"titulo": "Como sobrevivem", "texto": "Protegem as células com açúcares e proteínas protectoras e reparam os danos quando a água volta."},
+        {"titulo": "Porque interessa", "texto": "É um modelo para perceber como as plantas podem aguentar climas mais secos."}
+      ],
+      "gancho": "Não resistem à seca. Fazem uma pausa.",
+      "pergunta": "O que acontece ao metabolismo de um musgo tolerante quando seca por completo?",
+      "resposta": "Pára, em pausa, e retoma quando a água volta.",
+      "fonte": null,
+      "imagem_url": null
+    },
+    {
+      "id": "exemplo-3",
+      "data": "2026-12-18",
+      "tema": "destaque",
+      "exemplo": true,
+      "titulo": "O oxigénio que respiramos veio da fotossíntese",
+      "resumo": "Foram seres minúsculos, as cianobactérias, que começaram a encher a atmosfera de oxigénio.",
+      "passos": [
+        {"icone": "celula", "rotulo": "Cianobactérias"},
+        {"icone": "sol", "rotulo": "Luz e água"},
+        {"icone": "vento", "rotulo": "Oxigénio sobe"},
+        {"icone": "floresta", "rotulo": "Vida complexa"}
+      ],
+      "numero": {"valor": "≈ 2,4 mil milhões de anos", "legenda": "quando o oxigénio começou a acumular-se na atmosfera"},
+      "pontos": [
+        {"titulo": "O que aconteceu", "texto": "As cianobactérias fizeram fotossíntese durante muito tempo e o oxigénio foi-se acumulando."},
+        {"titulo": "Porque interessa", "texto": "Mudou a química do planeta e abriu caminho a organismos que dependem do oxigénio."}
+      ],
+      "gancho": "Cada respiração tem uma dívida com a fotossíntese.",
+      "pergunta": "Que seres começaram a encher a atmosfera de oxigénio?",
+      "resposta": "As cianobactérias, com a fotossíntese.",
+      "fonte": null,
+      "imagem_url": null
+    }
+  ]
+}
