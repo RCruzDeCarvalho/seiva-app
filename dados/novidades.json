@@ -1,6 +1,153 @@
 {
-  "atualizado": "2026-12-18",
+  "atualizado": "2026-12-19",
   "itens": [
+    {
+      "id": "2026-12-19-1",
+      "data": "2026-12-19",
+      "tema": "fisiologia",
+      "titulo": "Musgos rasteiros fotossintetizam mais do que os erectos",
+      "resumo": "Em musgos do nordeste dos EUA, os pleurocárpicos (rasteiros) mostraram fotossíntese mais alta do que os acrocárpicos (erectos).",
+      "sintese": "Os autores compararam musgos acrocárpicos e pleurocárpicos comuns no nordeste dos EUA. Usaram microtomografia computorizada para descrever a forma dos gametófitos. Mediram a assimilação de CO2 e ligaram-na à geometria. Os pleurocárpicos tiveram fotossíntese mais alta. A assimilação máxima de CO2 subiu com a razão entre superfície e volume do gametófito, nos dois hábitos. Isto interessa a modelos de balanço de carbono e ao uso de musgos em infra-estruturas verdes. É uma pré-publicação, ainda sem revisão por pares.",
+      "passos": [
+        {
+          "icone": "planta",
+          "rotulo": "Hábito de crescimento"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Mais superfície por volume"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Mais CO2 assimilado"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Musgos acrocárpicos e pleurocárpicos do nordeste dos EUA",
+        "Microtomografia computorizada (microCT)",
+        "Trocas gasosas e assimilação máxima de CO2"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Medir a fluorescência da clorofila durante a dessecação em espécies de hábito erecto e rasteiro e ver se a geometria muda a recuperação",
+        "Testar se a razão entre superfície e volume do gametófito também prevê a velocidade de secagem e de reidratação"
+      ],
+      "autores": "McNamee T, Borsuk AM",
+      "instituicoes": [
+        "Columbia University"
+      ],
+      "fonte": {
+        "tipo": "preprint",
+        "titulo": "Linking Moss Growth Habit to Carbon Assimilation Capacity",
+        "revista": "bioRxiv",
+        "ano": 2026,
+        "doi": "10.64898/2026.12.12.773558",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-19-2",
+      "data": "2026-12-19",
+      "tema": "botanica",
+      "titulo": "Musgos diferentes registam de forma diferente a poluição de uma cimenteira",
+      "resumo": "Cinco musgos expostos em sacos junto a uma cimenteira na Polónia acumularam elementos vestigiais de modo distinto, por isso não são intermutáveis como biomonitores.",
+      "sintese": "Os autores expuseram cinco musgos terrestres em sacos junto a uma cimenteira em Opole, na Polónia. A exposição durou três e seis meses, com e sem cobertura contra a chuva. Mediram Zn, Pb, Cd, Mn, Cu, Ni e Fe, a susceptibilidade magnética e características das folhas. A espécie e o tempo de exposição foram os principais factores. Climacium dendroides acumulou mais Fe e Cu, e Hypnum cupressiforme mostrou uma resposta ao Pb bem mais forte. Os autores concluem que as espécies de musgos não são intermutáveis como biomonitores da poluição de cimenteiras.",
+      "passos": [
+        {
+          "icone": "nuvem",
+          "rotulo": "Partículas da cimenteira"
+        },
+        {
+          "icone": "relva",
+          "rotulo": "Musgo retém elementos"
+        },
+        {
+          "icone": "aviso",
+          "rotulo": "Espécie muda o registo"
+        }
+      ],
+      "numero": {
+        "valor": "5",
+        "legenda": "espécies de musgos comparadas em sacos junto à cimenteira"
+      },
+      "metodos": [
+        "Climacium dendroides, Hypnum cupressiforme, Plagiomnium affine, Pseudoscleropodium purum e Thuidium tamariscinum",
+        "Sacos de musgo expostos 3 e 6 meses, com e sem cobertura",
+        "Zn, Pb, Cd, Mn, Cu, Ni e Fe e susceptibilidade magnética",
+        "Modelos lineares, PCA e RDA"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Juntar fluorescência da clorofila ao desenho dos sacos de musgo para ver o efeito fisiológico da carga de Ni e Fe",
+        "Ver se a morfologia da folha também explica diferenças de acumulação e de dano em briófitas expostas a metais em laboratório"
+      ],
+      "autores": "Łuczak K, Kusza G, Plášek V et al.",
+      "instituicoes": [
+        "University of Opole",
+        "University of Ostrava",
+        "Jagiellonian University"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Moss morphology and pollutant characteristics shape element-specific accumulation under airborne cement-plant pollution",
+        "revista": "Journal of Hazardous Materials",
+        "ano": 2026,
+        "doi": "10.1016/j.jhazmat.2026.144538",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-19-3",
+      "data": "2026-12-19",
+      "tema": "destaque",
+      "titulo": "Briófitas voltam a surgir como um só grupo na árvore das plantas terrestres",
+      "resumo": "Com 243 genomas de embriófitas e várias algas como grupo externo, os dados apoiam que as briófitas formam um grupo monofilético.",
+      "sintese": "Os autores montaram um conjunto de genomas de 243 espécies de embriófitas e 12 espécies de algas. Testaram a monofilia das briófitas com vários modelos de substituição, tratamentos dos dados e métodos de inferência. Encontraram forte apoio à monofilia quando há várias algas como grupo externo. Variar a composição das algas alterou a árvore, o que mostra um efeito do grupo externo. Três métodos de enraizamento sem grupo externo também apoiaram a monofilia. Os autores propõem que o sinal é genuíno e não um artefacto.",
+      "passos": [
+        {
+          "icone": "mundo",
+          "rotulo": "243 genomas"
+        },
+        {
+          "icone": "ciencia",
+          "rotulo": "Vários grupos externos"
+        },
+        {
+          "icone": "arvore",
+          "rotulo": "Briófitas monofiléticas"
+        }
+      ],
+      "numero": {
+        "valor": "243",
+        "legenda": "espécies de embriófitas no conjunto de genomas"
+      },
+      "metodos": [
+        "Genomas de 243 embriófitas e 12 algas",
+        "Vários modelos de substituição, recodificação e filtragem",
+        "Três métodos de enraizamento sem grupo externo"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Comparar a tolerância à dessecação entre briófitas e plantas vasculares à luz de uma origem comum das briófitas",
+        "Rever a escolha de espécies de briófitas em estudos comparativos de ecofisiologia, com a nova árvore como referência"
+      ],
+      "autores": "Chen H, de Vries J",
+      "instituicoes": [
+        "University of Göttingen"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Rooting the deep divergence of land plants",
+        "revista": "Proceedings of the National Academy of Sciences",
+        "ano": 2026,
+        "doi": "10.1073/pnas.2536104124",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-18-1",
       "data": "2026-12-18",
