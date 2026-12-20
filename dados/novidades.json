@@ -1,6 +1,102 @@
 {
-  "atualizado": "2026-12-19",
+  "atualizado": "2026-12-20",
   "itens": [
+    {
+      "id": "2026-12-20-1",
+      "data": "2026-12-20",
+      "tema": "fisiologia",
+      "titulo": "Feto de ressurreição guarda a tolerância à seca no rizoma",
+      "resumo": "Em Anemia caffrorum, o rizoma é tolerante à dessecação todo o ano e pode comandar a tolerância sazonal das frondes.",
+      "sintese": "Anemia caffrorum é o único feto conhecido com tolerância à dessecação sazonal, o que permite comparar plantas tolerantes e sensíveis na mesma espécie. Os autores combinaram transcriptómica e fisiologia em frondes e rizomas, e juntaram proteómica e metabolómica no rizoma. As frondes tolerantes protegeram a fotossíntese e a respiração, e as sensíveis mostraram um perfil de senescência. O rizoma tinha sinais de tolerância nas duas estações e, no Verão, usava reservas lipídicas pelo ciclo do glioxilato. Homólogos de MFT no rizoma acompanharam a mudança sazonal e podem regular a tolerância das frondes.",
+      "passos": [
+        {
+          "icone": "tempo",
+          "rotulo": "Estação seca"
+        },
+        {
+          "icone": "terra",
+          "rotulo": "Rizoma tolerante"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Fronde protegida"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Anemia caffrorum, feto de ressurreição",
+        "Frondes e rizomas, tolerantes e sensíveis",
+        "Transcriptómica e fisiologia",
+        "Proteómica e metabolómica do rizoma"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Comparar o papel das reservas lipídicas e do ciclo do glioxilato com o que se passa em briófitas que se dessecam",
+        "Procurar homólogos de MFT em transcriptomas de briófitas durante a dessecação e a reidratação"
+      ],
+      "autores": "Wittenberg MF, Khan F, Shoko R et al.",
+      "instituicoes": [
+        "University of Cape Town",
+        "Center of Plant Systems Biology and Biotechnology, Plovdiv"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Seasonal Desiccation Tolerance in a Resurrection Fern is Rooted in Its Rhizome",
+        "revista": "Physiologia Plantarum",
+        "ano": 2026,
+        "doi": "10.1111/ppl.71214",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-20-2",
+      "data": "2026-12-20",
+      "tema": "fisiologia",
+      "titulo": "Na+/K+ na folha avisa quando a halófita Suaeda salsa perde fotossíntese",
+      "resumo": "Acima da salinidade óptima, a razão Na+/K+ na folha de Suaeda salsa serve de indicador do declínio da fotossíntese.",
+      "sintese": "Suaeda salsa é uma euhalófita útil para restaurar solos salinos, mas faltava quantificar a ligação entre fotossíntese e equilíbrio iónico. Os autores cultivaram plântulas num gradiente de 0 a 400 mM de NaCl. Mediram crescimento, trocas gasosas, fluorescência da clorofila (Fv/Fm, ΦPSII e ETR) e Na+ e K+ nas folhas. A salinidade moderada favoreceu o crescimento e a fotossíntese, numa resposta que não foi monótona. Passado o óptimo, a razão Na+/K+ mostrou-se um indicador promissor da queda da fotossíntese.",
+      "passos": [
+        {
+          "icone": "agua",
+          "rotulo": "Sal em excesso"
+        },
+        {
+          "icone": "sobe",
+          "rotulo": "Na+/K+ sobe"
+        },
+        {
+          "icone": "desce",
+          "rotulo": "Fotossíntese cai"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Suaeda salsa, plântulas",
+        "Gradiente de 0 a 400 mM de NaCl",
+        "Trocas gasosas e fluorescência da clorofila",
+        "Regressão linear e por troços em 36 plantas"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Medir Na+/K+ e fluorescência da clorofila em halófitas de sapal ao longo de um gradiente de salinidade",
+        "Testar se um limiar de Na+/K+ também separa respostas de diatomáceas ou briófitas expostas a sal"
+      ],
+      "autores": "Zang W, Miao R",
+      "instituicoes": [
+        "Weifang University",
+        "Shandong Transport Vocational College"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Photosynthetic and ionic homeostasis responses of the halophyte Suaeda salsa to different salinity levels",
+        "revista": "Frontiers in Plant Science",
+        "ano": 2026,
+        "doi": "10.3389/fpls.2026.1963195",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-19-1",
       "data": "2026-12-19",
