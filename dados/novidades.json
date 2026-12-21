@@ -1,6 +1,155 @@
 {
-  "atualizado": "2026-12-20",
+  "atualizado": "2026-12-21",
   "itens": [
+    {
+      "id": "2026-12-21-1",
+      "data": "2026-12-21",
+      "tema": "fisiologia",
+      "titulo": "Frio e seca em sequência lesam menos do que a seca sozinha",
+      "resumo": "Em Bouteloua dactyloides, o frio e a seca em sequência causaram menos dano membranar do que a seca isolada.",
+      "sintese": "Os autores expuseram plântulas de Bouteloua dactyloides a frio, a seca, aos dois em sequência e a uma fase de recuperação. Mediram fuga de electrólitos, malondialdeído, enzimas antioxidantes, prolina e a ultra-estrutura dos cloroplastos e juntaram RNA-seq da parte aérea e das raízes. O stress combinado deu menos malondialdeído e menos fuga de electrólitos do que a seca sozinha. O frio sozinho reduziu o empilhamento dos tilacóides e esse efeito persistiu em parte após a recuperação. Os autores ligam a resposta combinada à regulação antioxidante e redox e à modulação da capacidade fotossintética.",
+      "passos": [
+        {
+          "icone": "nuvem",
+          "rotulo": "Frio e seca"
+        },
+        {
+          "icone": "raio",
+          "rotulo": "Defesas antioxidantes"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Menos dano celular"
+        }
+      ],
+      "numero": {
+        "valor": "45,38 %",
+        "legenda": "empilhamento dos tilacóides no frio sozinho face ao controlo"
+      },
+      "metodos": [
+        "Bouteloua dactyloides, plântulas",
+        "Frio, seca, sequência dos dois e recuperação",
+        "Fuga de electrólitos e ultra-estrutura dos cloroplastos",
+        "RNA-seq da parte aérea e das raízes"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Testar a ordem inversa do stress em briófitas, com fluorescência da clorofila na dessecação e na reidratação",
+        "Ver se uma passagem pelo frio também protege diatomáceas expostas depois a stress osmótico"
+      ],
+      "autores": "Dong D, Zhao Z, Xie X et al.",
+      "instituicoes": [
+        "Experimental Centre of Forestry in North China, Chinese Academy of Forestry",
+        "Institute of Ecological Protection and Restoration, Chinese Academy of Forestry"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Physiological and transcriptomic responses of Bouteloua dactyloides to combined abiotic stress",
+        "revista": "BMC Plant Biology",
+        "ano": 2026,
+        "doi": "10.1186/s12870-026-10563-0",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-21-2",
+      "data": "2026-12-21",
+      "tema": "botanica",
+      "titulo": "Cada crosta biológica deixa uma assinatura genética no solo",
+      "resumo": "Sob crostas de algas, líquenes e musgos, o solo guardou perfis de genes de ciclos de nutrientes bem diferentes.",
+      "sintese": "Os autores analisaram nove metagenomas de solo sob crostas dominadas por algas, por líquenes e por musgos num ecossistema arenoso alpino e todos os perfis funcionais estudados diferiram entre tipos de crosta. O solo sob algas teve mais marcadores do ciclo de Calvin-Benson-Bassham e vários genes de aquisição de azoto e fósforo. O solo sob líquenes destacou-se em acetato, desnitrificação, fosfonatos e enxofre orgânico. O solo sob musgos teve mais genes de degradação de celulose, hemicelulose e pectina e mais sinais de solubilização de fósforo inorgânico. São potenciais codificados no ADN e não taxas medidas no terreno.",
+      "passos": [
+        {
+          "icone": "terra",
+          "rotulo": "Crosta dominante"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Genes diferentes"
+        },
+        {
+          "icone": "relva",
+          "rotulo": "Ciclos de nutrientes"
+        }
+      ],
+      "numero": {
+        "valor": "9",
+        "legenda": "metagenomas de solo sob três tipos de crosta"
+      },
+      "metodos": [
+        "Solo de 0 a 2 cm sob crostas de algas, líquenes e musgos",
+        "Três réplicas compostas por tipo de crosta",
+        "Metagenómica shotgun",
+        "Anotações KEGG e CAZy reorganizadas pelos autores"
+      ],
+      "lacunas": [
+        "Um só local e uma só colheita em Agosto não sustentam generalização regional",
+        "O potencial codificado no ADN não prova taxas de processo no terreno",
+        "Falta ligar os genes aos taxa que os transportam"
+      ],
+      "ideias": [
+        "Comparar solos sob crostas de musgos e de algas em Portugal com fluorescência e metagenómica emparelhadas",
+        "Juntar medições de fluxo e de enzimas ao desenho para testar se o potencial genético se realiza após a chuva"
+      ],
+      "autores": "Liu M, Han Y, Wang Z et al.",
+      "instituicoes": [],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Contrasting C–N–P–S cycling and carbohydrate-degradation gene profiles beneath three biocrust types in an alpine sandy ecosystem",
+        "revista": "Frontiers in Microbiology",
+        "ano": 2026,
+        "doi": "10.3389/fmicb.2026.2059159",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-21-3",
+      "data": "2026-12-21",
+      "tema": "destaque",
+      "titulo": "Bactéria por cultivar cola-se a diatomáceas e desvia-lhes carbono e azoto",
+      "resumo": "Uma bactéria Rickettsiales por cultivar foi associada à morte de duas diatomáceas marinhas em laboratório.",
+      "sintese": "Os autores identificaram uma bactéria Rickettsiales por cultivar, Candidatus Ectophaeorickettsia, cuja abundância acompanhou a actividade algicida contra Phaeodactylum tricornutum e Thalassiosira pseudonana. Juntaram transcriptómica, NanoSIMS, modelação metabólica e imagem de célula única. Os dados apontam para um ectossimbionte agarrado à superfície e com metabolismo completo e poucas auxotrofias. Depois da morte da diatomácea, a bactéria passou a consumir carbono fixado pela fotossíntese do hospedeiro e a desviar azoto assimilado havia pouco. Pertence a um clado cosmopolita da família Athabascaceae e é próxima de patogénios intracelulares obrigatórios.",
+      "passos": [
+        {
+          "icone": "celula",
+          "rotulo": "Bactéria adere"
+        },
+        {
+          "icone": "aviso",
+          "rotulo": "Diatomácea morre"
+        },
+        {
+          "icone": "gota",
+          "rotulo": "Azoto desviado"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Phaeodactylum tricornutum e Thalassiosira pseudonana em laboratório",
+        "Transcriptómica e modelação metabólica",
+        "NanoSIMS e imagem de célula única"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Procurar sinais desta linhagem em culturas de diatomáceas usadas em ecotoxicologia antes de atribuir mortes ao tóxico",
+        "Testar se contaminantes mudam a adesão bacteriana e a fluorescência da clorofila das diatomáceas"
+      ],
+      "autores": "Morris MM, Kimbrel JA, Baker LJ et al.",
+      "instituicoes": [
+        "Lawrence Livermore National Laboratory"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "An uncultivated Rickettsiales is implicated in diatom mortality and nitrogen siphoning",
+        "revista": "Nature Microbiology",
+        "ano": 2026,
+        "doi": "10.1038/s41564-026-02553-7",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-20-1",
       "data": "2026-12-20",
