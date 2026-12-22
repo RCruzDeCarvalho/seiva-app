@@ -1,6 +1,168 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-22",
   "itens": [
+    {
+      "id": "2026-12-22-1",
+      "data": "2026-12-22",
+      "tema": "fisiologia",
+      "titulo": "Circuito sensível ao calor protege o fotossistema II no tomate",
+      "resumo": "Um circuito que só liga com calor fez o tomate acumular mais proteína D1 e resistir melhor ao stress térmico.",
+      "sintese": "A subunidade D1 do fotossistema II é muito vulnerável ao calor e as proteínas AtHCF173 e AtHCF244 de Arabidopsis thaliana estabilizam o fotossistema II ao promover a produção nova de D1. A sobreexpressão constitutiva das duas no tomate aumentou a acumulação de D1 e a termotolerância, com efeito superior de AtHCF244. No tabaco, a expressão heteróloga nos cloroplastos também melhorou a termotolerância, mas causou nanismo e clorose. Os autores ligaram uma variante inactiva do factor SlbZIP18 ao activador GAL4-VP16 e criaram um sistema que activa AtHCF244 só sob calor e não a temperaturas normais. As linhas de tomate com esse circuito acumularam mais D1 e resistiram melhor ao calor numa estufa de plástico.",
+      "passos": [
+        {
+          "icone": "calor",
+          "rotulo": "Calor forte"
+        },
+        {
+          "icone": "raio",
+          "rotulo": "Circuito liga"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "D1 aumenta"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Tomate resiste"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Solanum lycopersicum e Nicotiana tabacum",
+        "Sobreexpressão de AtHCF173 e de AtHCF244",
+        "Circuito HRPPS com SlbZIP18 e GAL4-VP16",
+        "Stress térmico em estufa de plástico"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Testar activação condicional de protectores do fotossistema II em briófitas sob calor e dessecação, com fluorescência da clorofila na recuperação",
+        "Comparar expressão constitutiva e induzida pelo calor em diatomáceas para separar protecção fotossintética de custos de crescimento"
+      ],
+      "autores": "Zhang G, Wang T, Wang Y et al.",
+      "instituicoes": [
+        "Shandong Agricultural University",
+        "Heze University"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Conditional activation of HCF244 via a synthetic heat-responsive circuit protects photosystem II and improves tomato thermal resilience",
+        "revista": "New Phytologist",
+        "ano": 2026,
+        "doi": "10.1111/nph.71823",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-22-2",
+      "data": "2026-12-22",
+      "tema": "botanica",
+      "titulo": "A crosta biológica cobre menos terra do que os modelos globais diziam",
+      "resumo": "No sudeste da Austrália, a cobertura média prevista da crosta biológica foi de 12,6 % e os modelos globais anteriores estimavam duas a três vezes mais.",
+      "sintese": "Os autores amostraram 397 locais numa região de 1,72 milhões de quilómetros quadrados e modelaram a cobertura da crosta e a distribuição de 59 espécies de líquenes e briófitas. A cobertura média prevista foi de 12,6 % da superfície, com os valores mais altos nas terras secas semiáridas e áridas. As comunidades assentavam num núcleo de cerca de 12 espécies dominantes, com muitas outras de nichos mais estreitos. Planícies de inundação activas e dunas inibiram fortemente a crosta, ao passo que solos calcários a favoreceram. Muita da área com cobertura substancial estava em terras de pastoreio e uma parte considerável das terras hoje cultivadas poderia ter tido crosta substancial antes do cultivo.",
+      "passos": [
+        {
+          "icone": "terra",
+          "rotulo": "Solos estáveis"
+        },
+        {
+          "icone": "relva",
+          "rotulo": "Crosta instala-se"
+        },
+        {
+          "icone": "aviso",
+          "rotulo": "Cultivo elimina"
+        },
+        {
+          "icone": "mundo",
+          "rotulo": "Mapa regional"
+        }
+      ],
+      "numero": {
+        "valor": "12,6 %",
+        "legenda": "cobertura média prevista no sudeste da Austrália"
+      },
+      "metodos": [
+        "397 locais amostrados no sudeste da Austrália",
+        "Modelos bayesianos de distribuição com regressões de processo gaussiano",
+        "Cobertura da crosta e 59 espécies componentes"
+      ],
+      "lacunas": [
+        "As cianobactérias sem pigmento escuro podem ter ficado por contar e a cobertura total pode estar subestimada",
+        "As espécies muito comuns podem precisar de modelos próprios em vez da distribuição binomial usada para todas"
+      ],
+      "ideias": [
+        "Amostrar crostas portuguesas a escala fina e cruzar cobertura com tipo de solo, pastoreio e distância a cultivos",
+        "Juntar o mapa de cobertura a medições de fluorescência após reidratação para ligar presença da crosta a actividade fotossintética"
+      ],
+      "autores": "Mallen-Cooper M, Hao T, Cornwell WK, Eldridge DJ",
+      "instituicoes": [],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Fine-Scale Features and Land Use Conflicts Drive Biocrust Distributions: Models Across Southeastern Australia",
+        "revista": "Ecosphere",
+        "ano": 2026,
+        "doi": "10.1002/ecs2.70885",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-22-3",
+      "data": "2026-12-22",
+      "tema": "destaque",
+      "titulo": "Bactérias associadas decidem se uma diatomácea sobrevive a poluentes",
+      "resumo": "Com o seu microbioma natural, a diatomácea Chaetoceros neogracilis tolerou doses mais de dez vezes maiores de três poluentes.",
+      "sintese": "Os autores testaram 670 poluentes químicos na diatomácea cosmopolita Chaetoceros neogracilis com e sem o seu microbioma natural. Sem bactérias, 16 % dos compostos mataram ou inibiram fortemente o crescimento e só cinco estavam classificados como algicidas. A presença de bactérias inverteu o destino das células perante 19 compostos e alterou mais do que o dobro o crescimento perante 29. Perante três poluentes escolhidos, as diatomáceas com microbioma toleraram doses mais de dez vezes maiores e mantiveram ou recuperaram a eficiência fotossintética máxima, que caiu para zero em 24 horas sem bactérias. Duas bactérias isoladas degradaram o 4-aminofenol até ele deixar de ser detectável em 24 horas, o que aponta para desintoxicação directa.",
+      "passos": [
+        {
+          "icone": "aviso",
+          "rotulo": "Poluente presente"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Bactérias degradam"
+        },
+        {
+          "icone": "sol",
+          "rotulo": "Fotossistema resiste"
+        },
+        {
+          "icone": "agua",
+          "rotulo": "Diatomácea sobrevive"
+        }
+      ],
+      "numero": {
+        "valor": "670",
+        "legenda": "compostos testados com e sem microbioma"
+      },
+      "metodos": [
+        "Chaetoceros neogracilis com e sem microbioma natural",
+        "670 compostos a 1 µM durante 14 dias",
+        "Comunidades bacterianas sintéticas reconstituídas",
+        "Espectrometria de massa e sequenciação de genomas"
+      ],
+      "lacunas": [
+        "Falta saber se as bactérias desintoxicantes protegem comunidades naturais de fitoplâncton",
+        "Falta saber se as diatomáceas recrutam activamente bactérias degradadoras quando estão sob stress",
+        "Os produtos intermédios da degradação do 4-aminofenol não foram identificados"
+      ],
+      "ideias": [
+        "Repetir o desenho com e sem microbioma em diatomáceas de água doce, com fluorescência da clorofila como leitura rápida de toxicidade",
+        "Testar se o microbioma associado a briófitas altera a toxicidade de fármacos e de produtos de higiene em ensaios de dessecação e reidratação"
+      ],
+      "autores": "Zwahlen SM, Pahl V, Jacoby R et al.",
+      "instituicoes": [],
+      "fonte": {
+        "tipo": "preprint",
+        "titulo": "Host-associated bacteria modulate microalgal resilience across the pollutant chemical space",
+        "revista": "bioRxiv",
+        "ano": 2026,
+        "doi": "10.64898/2026.12.09.771918",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-21-1",
       "data": "2026-12-21",
