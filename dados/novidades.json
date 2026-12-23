@@ -1,6 +1,180 @@
 {
-  "atualizado": "2026-12-22",
+  "atualizado": "2026-12-23",
   "itens": [
+    {
+      "id": "2026-12-23-1",
+      "data": "2026-12-23",
+      "tema": "fisiologia",
+      "titulo": "Fluorescência revela custo fotossintético da consanguinidade no morangueiro",
+      "resumo": "Linhas S10 perderam eficiência fotossintética e antena funcional do fotossistema II, com recuperação parcial no híbrido F1.",
+      "sintese": "Os autores compararam a cultivar vegetativa Seolhyang, o híbrido F1 Seeberry, linhas endogâmicas S10 de Fragaria × ananassa e a espécie diplóide Fragaria vesca. Após stress térmico a 35 °C, a eficiência fotossintética caiu nas linhas S10 e em Fragaria vesca, mas manteve-se em Seolhyang e no F1. A curva OJIP foi mais baixa nas linhas S10 e a antena funcional do fotossistema II ficou em 92,0 % do valor de Seolhyang, contra 98,6 % no F1. As linhas S10 tinham ainda menos clorofila a e b, estomas e cloroplastos mais pequenos e produção de 9,7 t por hectare, contra 31,8 t no F1 e 38,2 t em Seolhyang. O cruzamento restaurou parte da função fotossintética, sem igualar a cultivar vegetativa.",
+      "passos": [
+        {
+          "icone": "calor",
+          "rotulo": "Calor de 35°C"
+        },
+        {
+          "icone": "planta",
+          "rotulo": "Linhas S10 frágeis"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Antena funcional menor"
+        },
+        {
+          "icone": "sobe",
+          "rotulo": "F1 recupera parte"
+        }
+      ],
+      "numero": {
+        "valor": "98,6 %",
+        "legenda": "antena funcional do F1 face a Seolhyang"
+      },
+      "metodos": [
+        "Fragaria × ananassa S10 e F1 Seeberry",
+        "Fluorescência OJIP e cinética lenta",
+        "Stress térmico a 35 °C por 1 h",
+        "Clorofila, estomas e produção"
+      ],
+      "lacunas": [
+        "Falta comparação directa com as cultivares parentais originais Toyonoka e Benihoppe para quantificar a depressão por consanguinidade"
+      ],
+      "ideias": [
+        "Usar OJIP e tamanho funcional da antena como triagem precoce de genótipos de briófitas sob calor e dessecação",
+        "Testar em diatomáceas se a recuperação da antena funcional após calor prevê crescimento melhor do que Fv por Fm isolado"
+      ],
+      "autores": "Kim YR, Mun SY, Kim JH et al.",
+      "instituicoes": [
+        "Gyeongsang National University",
+        "National Institute of Agricultural Sciences, RDA"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Analysis of chlorophyll fluorescence characteristics in F1 cultivar and inbred lines derived from octoploid strawberry (Fragaria × ananassa Duch.)",
+        "revista": "Scientific Reports",
+        "ano": 2026,
+        "doi": "10.1038/s41598-026-85155-x",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-23-2",
+      "data": "2026-12-23",
+      "tema": "botanica",
+      "titulo": "Nova diatomácea rara em lagos salinos do deserto",
+      "resumo": "Spargeria desertorum foi descrita de sedimentos de quatro lagos salinos e muito alcalinos do Badain Jaran.",
+      "sintese": "O género Spargeria tinha apenas duas espécies conhecidas e esta nova espécie foi reconhecida por microscopia óptica e electrónica de varrimento. As válvulas têm contorno linear-elíptico a lanceolado e hímenes siliciosos posicionados à superfície das aréolas, sem estarem afundados nelas. A espécie foi muito rara nos quatro lagos, com no máximo 0,4 % das comunidades de diatomáceas contadas. Os lagos são hiposalinos a mesosalinos, muito alcalinos e ricos em fósforo total, azoto total e carbono orgânico dissolvido. Sem dados de DNA, a posição do género na família continua assente só na morfologia.",
+      "passos": [
+        {
+          "icone": "terra",
+          "rotulo": "Lagos salinos desérticos"
+        },
+        {
+          "icone": "olho",
+          "rotulo": "Válvulas muito raras"
+        },
+        {
+          "icone": "ciencia",
+          "rotulo": "Microscopia electrónica"
+        },
+        {
+          "icone": "gota",
+          "rotulo": "Espécie nova descrita"
+        }
+      ],
+      "numero": {
+        "valor": "0,4 %",
+        "legenda": "abundância máxima nas comunidades de diatomáceas"
+      },
+      "metodos": [
+        "Sedimentos superficiais de quatro lagos",
+        "Microscopia óptica a ×1000",
+        "Microscopia electrónica de varrimento",
+        "Contagem mínima de 500 válvulas"
+      ],
+      "lacunas": [
+        "Falta material vivo para PCR de célula única e para testar a posição molecular do género",
+        "Falta uma análise filogenética formal da posição de Spargeria na árvore das diatomáceas"
+      ],
+      "ideias": [
+        "Procurar Spargeria em lagos salinos ibéricos juntando sedimentos, microscopia e DNA ambiental",
+        "Testar se táxones raros de lagos alcalinos melhoram índices de biomonitorização de salinidade"
+      ],
+      "autores": "Rioual P, Kociolek JP, Chu G et al.",
+      "instituicoes": [
+        "Institute of Geology and Geophysics, Chinese Academy of Sciences",
+        "University of Colorado Boulder",
+        "Taiyuan Normal University"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "A New Species of the Rare Diatom Genus Spargeria (Bacillariophyceae) from Saline Lakes of the Badain Jaran Desert, Inner Mongolia, China",
+        "revista": "Taxonomy",
+        "ano": 2026,
+        "doi": "10.3390/taxonomy6040082",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-23-3",
+      "data": "2026-12-23",
+      "tema": "destaque",
+      "titulo": "Genomas de priapulídeos guardam organização ancestral",
+      "resumo": "Dois priapulídeos não sofreram a evolução genómica acelerada vista noutros ecdisozóarios.",
+      "sintese": "Os autores montaram genomas à escala cromossómica de Priapulus caudatus e Halicryptus spinulosus, espécies divergentes há cerca de 450 milhões de anos. Os genomas têm 14 e 13 cromossomas e tamanhos de 602 e 334 Mb, mas conservam bem as unidades cromossómicas ancestrais. Isto indica que rearranjos e perdas extensas de genes ocorreram repetidamente noutras linhagens de ecdisozóarios, afectando funções como motilidade ciliar e divisão celular. Houve ainda uma duplicação ancestral de todo o genoma nos priapulídeos, com poucos parálogos retidos. Os parálogos retidos mostram especialização funcional e expressão preferencial durante a formação da probóscide eversível.",
+      "passos": [
+        {
+          "icone": "tempo",
+          "rotulo": "Linhagem muito antiga"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Genomas cromossómicos completos"
+        },
+        {
+          "icone": "mundo",
+          "rotulo": "Perdas repetidas noutros"
+        },
+        {
+          "icone": "ideia",
+          "rotulo": "Duplicação ancestral detectada"
+        }
+      ],
+      "numero": {
+        "valor": "≈450 milhões",
+        "legenda": "anos desde a divergência das duas espécies"
+      },
+      "metodos": [
+        "Priapulus caudatus e Halicryptus spinulosus",
+        "Genomas à escala cromossómica",
+        "Comparação de grupos de ligação ancestrais",
+        "Expressão génica e epigenética"
+      ],
+      "lacunas": [
+        "Falta um genoma de alta qualidade de Meiopriapulus ou de linhagem basal próxima para saber se a duplicação antecedeu o grupo coroa"
+      ],
+      "ideias": [
+        "Comparar perdas génicas repetidas em linhagens extremófilas e relacioná-las com tolerância à dessecação",
+        "Testar em diatomáceas se duplicações antigas deixam parálogos especializados sob stress salino"
+      ],
+      "autores": "Marlétaz F, Vellutini BC, Andrikou C et al.",
+      "instituicoes": [
+        "University College London",
+        "University of Bergen",
+        "University of St Andrews"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Priapulids polarize the recurring genomic evolution of Ecdysozoa",
+        "revista": "Nature",
+        "ano": 2026,
+        "doi": "10.1038/s41586-026-11425-3",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-22-1",
       "data": "2026-12-22",
