@@ -1,6 +1,178 @@
 {
-  "atualizado": "2026-12-23",
+  "atualizado": "2026-12-24",
   "itens": [
+    {
+      "id": "2026-12-24-1",
+      "data": "2026-12-24",
+      "tema": "fisiologia",
+      "titulo": "Briófitas toleram stress mas falta prova no terreno",
+      "resumo": "Revisão junta dessecação, metais, azoto e interacções bióticas e pede ensaios longos em condições reais.",
+      "sintese": "Os autores reveram respostas de briófitas a extremos de temperatura, dessecação, contaminação por metais pesados e deposição de azoto. Incluíram também herbivoria, patogénios, competição, alelopatia e associações microbianas. Ligaram mecanismos moleculares, fisiológicos e ecológicos a telhados verdes, paredes vivas, restauro ecológico, estabilização de substrato e monitorização ambiental. O potencial hortícola das briófitas continua pouco explorado apesar das funções ecológicas descritas. As prioridades são estudar stresses múltiplos em interacção, fazer avaliações de campo de longo prazo e transferir traços de tolerância para aplicações resilientes.",
+      "passos": [
+        {
+          "icone": "gota",
+          "rotulo": "Dessecação e extremos"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Tolerância integrada"
+        },
+        {
+          "icone": "terra",
+          "rotulo": "Substrato estabilizado"
+        },
+        {
+          "icone": "mundo",
+          "rotulo": "Verde urbano resiliente"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Revisão da literatura",
+        "Escalas molecular a ecológica",
+        "Stress abiótico e biótico",
+        "Aplicações em paisagens geridas"
+      ],
+      "lacunas": [
+        "Falta compreender respostas a múltiplos stresses em interacção",
+        "Faltam avaliações de campo de longo prazo",
+        "Falta transferir traços de tolerância para aplicações hortícolas resilientes"
+      ],
+      "ideias": [
+        "Testar briófitas de crostas portuguesas sob dessecação, calor e deposição de azoto em simultâneo",
+        "Medir fluorescência e recuperação após reidratação em telhados verdes experimentais",
+        "Comparar espécies para biomonitorização de metais com calibração de campo longa"
+      ],
+      "autores": "Dai Z, Huang W-Z",
+      "instituicoes": [],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Bryophyte Stress Tolerance and Its Horticultural Applications: Mechanisms, Evidence Gaps, and Future Directions",
+        "revista": "Frontiers in Plant Science",
+        "ano": 2026,
+        "doi": "10.3389/fpls.2026.2080601",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-24-2",
+      "data": "2026-12-24",
+      "tema": "botanica",
+      "titulo": "Antibiótico mais novo nem sempre é o maior risco ecológico",
+      "resumo": "Em Chlorella a moxifloxacina foi a mais tóxica mas a ciprofloxacina deu o maior risco estimado para comunidades.",
+      "sintese": "Os autores expuseram Chlorella vulgaris durante 96 h a ciprofloxacina, levofloxacina e moxifloxacina entre 0,26 e 62,5 mg por litro. Os valores de EC50 foram superiores a 62,5, de 36,9 e de 3,6 mg por litro pela mesma ordem. Efeitos no crescimento, pigmentos, composição bioquímica e enzimas aumentaram em geral com a geração da fluoroquinolona. Na distribuição de sensibilidade de espécies a concentração perigosa para 5 % das espécies foi menor para a ciprofloxacina, com 0,034 mg por litro. O risco ecológico estimado foi alto para ciprofloxacina e levofloxacina e baixo para moxifloxacina.",
+      "passos": [
+        {
+          "icone": "agua",
+          "rotulo": "Antibióticos na água"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Chlorella exposta 96h"
+        },
+        {
+          "icone": "aviso",
+          "rotulo": "Geração mais tóxica"
+        },
+        {
+          "icone": "mundo",
+          "rotulo": "Risco comunitário inverte"
+        }
+      ],
+      "numero": {
+        "valor": "3,6 mg/L",
+        "legenda": "EC50 da moxifloxacina em Chlorella"
+      },
+      "metodos": [
+        "Chlorella vulgaris",
+        "Ensaio de crescimento de 96 h",
+        "Pigmentos, enzimas e peroxidação lipídica",
+        "Distribuição de sensibilidade de espécies"
+      ],
+      "lacunas": [
+        "Faltam dados ecotoxicológicos de longo prazo para o enquadramento regulatório",
+        "A avaliação de risco precisa de integrar dados de organismo e de comunidade"
+      ],
+      "ideias": [
+        "Repetir o desenho em diatomáceas com fluorescência OJIP e crescimento em paralelo",
+        "Testar misturas de fluoroquinolonas em crostas biológicas reidratadas",
+        "Comparar EC50 laboratorial com HC5 usando espécies locais de água doce"
+      ],
+      "autores": "Kergaravat SV, Romero N, Hernández SR et al.",
+      "instituicoes": [
+        "Universidad Nacional del Litoral",
+        "Consejo Nacional de Investigaciones Científicas y Técnicas"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Ecotoxicological effects of fluoroquinolones on Chlorella vulgaris and their consequences on higher biological organizational levels",
+        "revista": "Environmental Sciences Europe",
+        "ano": 2026,
+        "doi": "10.1186/s12302-026-01562-x",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-24-3",
+      "data": "2026-12-24",
+      "tema": "destaque",
+      "titulo": "Antibiótico esquecido prende a entrega de glicina",
+      "resumo": "A bottromicina A2 bloqueia a tradução ao prender EF-Tu com Gly-tRNA no ribossoma e atinge bem Clostridioides difficile.",
+      "sintese": "As bottromicinas foram isoladas nos anos 1950 a partir de Streptomyces e o mecanismo de acção continuava incerto. Os autores combinaram bioquímica, microbiologia, genética e estrutura para seguir a bottromicina A2. Ela liga-se à interface entre EF-Tu e a extremidade CCA do Gly-tRNA e prende o complexo no ribossoma em estado pré-acomodado. Assim a tradução pára nos codões de glicina sem contacto directo do fármaco com o ribossoma. Em Clostridioides difficile a concentração inibitória mínima foi 0,094 microgramas por mililitro, 3 a 13 vezes menor do que num painel de enterococos multirresistentes.",
+      "passos": [
+        {
+          "icone": "terra",
+          "rotulo": "Streptomyces do solo"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "EF-Tu fica preso"
+        },
+        {
+          "icone": "aviso",
+          "rotulo": "Pára na glicina"
+        },
+        {
+          "icone": "ciencia",
+          "rotulo": "Novo alvo antibiótico"
+        }
+      ],
+      "numero": {
+        "valor": "0,094 µg/mL",
+        "legenda": "MIC em Clostridioides difficile"
+      },
+      "metodos": [
+        "Bacillus subtilis e Escherichia coli",
+        "Ribo-seq e toeprinting",
+        "Criomicroscopia electrónica",
+        "Mutantes tuf e MIC"
+      ],
+      "lacunas": [
+        "Falta evidência directa de ligação a EF-Tu sem tRNA",
+        "Permeabilidade e efluxo limitam a actividade contra bactérias Gram-negativas"
+      ],
+      "ideias": [
+        "Procurar outros produtos naturais esquecidos com alvo fora do ribossoma",
+        "Testar se a selectividade por aminoacil-tRNA pode ser redesenhada para outros codões",
+        "Mapear resistência por efluxo antes de qualquer ensaio em animais"
+      ],
+      "autores": "Travin DY, Basu RS, Paranjpe MN et al.",
+      "instituicoes": [
+        "University of Illinois Chicago",
+        "University of Texas Medical Branch"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+        "revista": "Nature",
+        "ano": 2026,
+        "doi": "10.1038/s41586-026-11429-z",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-23-1",
       "data": "2026-12-23",
