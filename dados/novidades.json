@@ -1,6 +1,125 @@
 {
-  "atualizado": "2026-12-24",
+  "atualizado": "2026-12-25",
   "itens": [
+    {
+      "id": "2026-12-25-1",
+      "data": "2026-12-25",
+      "tema": "fisiologia",
+      "titulo": "Vias alternativas protegem o fotossistema I sob stress",
+      "resumo": "Revisão mostra que cada linhagem usa rotas próprias para escoar electrões e equilibrar ATP e NADPH.",
+      "sintese": "Seca, calor, frio, salinidade e luz flutuante abrandam a fixação de carbono mas a captação de luz continua. O excesso de electrões acumula-se no lado aceitador do fotossistema I e aumenta o risco de fotodano. Fluxo cíclico dependente de PGR5 e PGRL1 e de NDH, proteínas flavodiiron, ciclo água-água, PTOX e fotorrespiração aliviam essa pressão por vias distintas. As flavodiiron existem em cianobactérias, algas verdes, briófitas e gimnospérmicas mas perderam-se nas angiospérmicas. Medir só um sinal não chega para atribuir função a uma via e os autores pedem medições combinadas e validação no campo.",
+      "passos": [
+        {
+          "icone": "sol",
+          "rotulo": "Luz flutuante"
+        },
+        {
+          "icone": "raio",
+          "rotulo": "Electrões em excesso"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Fotossistema I protegido"
+        },
+        {
+          "icone": "ciencia",
+          "rotulo": "Medir várias vias"
+        }
+      ],
+      "numero": {
+        "valor": "≈1,29",
+        "legenda": "ATP por NADPH no fluxo linear"
+      },
+      "metodos": [
+        "Revisão narrativa da literatura",
+        "Evidência genética, fisiológica e estrutural",
+        "Cianobactérias a angiospérmicas",
+        "P700, fluorescência e trocas gasosas"
+      ],
+      "lacunas": [
+        "Falta saber se PGRL1 é a redutase ou um suporte regulador",
+        "Falta quantificar o fluxo dependente de NDH in vivo",
+        "Evidência vem sobretudo de modelos em condições controladas"
+      ],
+      "ideias": [
+        "Comparar P700 e fluorescência em briófitas durante reidratação rápida",
+        "Testar se a actividade flavodiiron explica a recuperação fotossintética após dessecação",
+        "Combinar trocas de oxigénio e fluorescência em crostas biológicas sob luz flutuante"
+      ],
+      "autores": "Khan BR, Sahani I, Gaur R et al.",
+      "instituicoes": [
+        "University of Scranton",
+        "Deen Dayal Upadhyaya Gorakhpur University"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Alternative electron transport pathways protect photosynthesis under climate stress through lineage-specific routes that differ in timing and energetic function",
+        "revista": "Scientific Reviews",
+        "ano": 2026,
+        "doi": "10.1038/s44573-026-00066-2",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-25-2",
+      "data": "2026-12-25",
+      "tema": "botanica",
+      "titulo": "Poeira fina de baterias fere diatomáceas por contacto",
+      "resumo": "Partículas finas da reciclagem aderiram às células, tiraram luz e danificaram frústulas sem depender de iões dissolvidos.",
+      "sintese": "Os autores compararam massa negra grosseira de cerca de 10 micrómetros com poeira negra fina de cerca de 1 micrómetro em Phaeodactylum tricornutum e Thalassiosira pseudonana. A fracção fina inibiu fortemente o crescimento, induziu stress fotossintético e aumentou a secreção de substâncias poliméricas extracelulares. Os lixiviados libertaram pouco lítio e cobre e causaram toxicidade negligenciável. A adesão associada a essas substâncias atenuou a luz local e aumentou abrasão, deformação da frústula e dano de membrana. O tamanho e a morfologia das partículas pesaram mais do que a composição elementar semelhante.",
+      "passos": [
+        {
+          "icone": "aviso",
+          "rotulo": "Poeira fina reciclada"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Adesão à célula"
+        },
+        {
+          "icone": "sol",
+          "rotulo": "Luz atenuada"
+        },
+        {
+          "icone": "desce",
+          "rotulo": "Crescimento inibido"
+        }
+      ],
+      "numero": {
+        "valor": "61 %",
+        "legenda": "células com membrana danificada"
+      },
+      "metodos": [
+        "Phaeodactylum tricornutum e Thalassiosira pseudonana",
+        "Massa negra e poeira negra",
+        "Lixiviação e exposição só a lixiviado",
+        "Microscopia electrónica e integridade de membrana"
+      ],
+      "lacunas": [
+        "Medições de tamanho e potencial zeta só captaram o estado inicial no meio",
+        "Falta seguir no tempo como as substâncias extracelulares alteram estabilidade e associação às células"
+      ],
+      "ideias": [
+        "Testar poeiras de reciclagem em diatomáceas de crostas de solo",
+        "Separar efeito de sombra e contacto com partículas inertes do mesmo tamanho",
+        "Medir fluorescência OJIP e substâncias extracelulares em misturas de partículas"
+      ],
+      "autores": "Huang T, Setyawati MI, Lim HK et al.",
+      "instituicoes": [
+        "Nanyang Technological University",
+        "China University of Mining and Technology"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Lithium-Ion Battery Recycling-Emitted Fine Particulates Induce Photophysiological and Biophysical Stress in Marine Diatoms",
+        "revista": "ACS Environmental Au",
+        "ano": 2026,
+        "doi": "10.1021/acsenvironau.6c00158",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-24-1",
       "data": "2026-12-24",
