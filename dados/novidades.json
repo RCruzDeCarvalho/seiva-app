@@ -1,6 +1,113 @@
 {
-  "atualizado": "2026-12-25",
+  "atualizado": "2026-12-26",
   "itens": [
+    {
+      "id": "2026-12-26-1",
+      "data": "2026-12-26",
+      "tema": "fisiologia",
+      "titulo": "Dois factores afinam a síntese de clorofila",
+      "resumo": "FRS5 e FRS9 mantêm a expressão basal de HEMC e travam a acumulação de um precursor fotossensível.",
+      "sintese": "A clorofila e outros tetrapirróis são feitos no plastídeo por vários passos enzimáticos regulados pela luz e pelo relógio circadiano. Os autores mostraram que FRS5 activa directamente o gene HEMC ao ligar-se ao seu promotor e que FRS9 estabiliza FRS5 por interacção entre proteínas. Sem FRS5 e FRS9, ou com HEMC reduzido, acumula-se protoclorofilida no escuro e a luz gera oxigénio singuleto. Mesmo em dose baixa, esse sinal activa defesa, trava o crescimento e pode matar células conforme a hora do dia. A resposta não usa o módulo canónico EX1 e WRKY18 e WRKY40, o que mostra outra via de sinalização por oxigénio singuleto.",
+      "passos": [
+        {
+          "icone": "sol",
+          "rotulo": "Luz do dia"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "HEMC basal"
+        },
+        {
+          "icone": "aviso",
+          "rotulo": "Precursor acumula"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Defesa activada"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Arabidopsis thaliana",
+        "Mutantes frs5 e frs9",
+        "Redução de expressão de HEMC",
+        "RNA-seq e medição de protoclorofilida"
+      ],
+      "lacunas": [
+        "Os reguladores transcricionais da maioria dos genes da via ainda são mal conhecidos"
+      ],
+      "ideias": [
+        "Procurar homólogos de FRS5 e FRS9 em briófitas e ligá-los à reidratação",
+        "Medir protoclorofilida e fluorescência ao amanhecer em crostas biológicas",
+        "Testar se luz flutuante após dessecação activa defesa por oxigénio singuleto"
+      ],
+      "autores": "Xu C, Chang L, Wang Z et al.",
+      "instituicoes": [],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Fine-tuning of tetrapyrrole biosynthesis through the FRS5–FRS9–HEMC axis coordinates light-dependent growth and defense in plants",
+        "revista": "Proceedings of the National Academy of Sciences",
+        "ano": 2026,
+        "doi": "10.1073/pnas.2622301123",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-26-2",
+      "data": "2026-12-26",
+      "tema": "botanica",
+      "titulo": "Metais guiam a sucessão em crostas de rejeitados",
+      "resumo": "De cianobactérias a musgos, as crostas enriqueceram nutrientes e redistribuíram metais em rejeitados de mina.",
+      "sintese": "Os autores compararam rejeitados nus com quatro estádios de crosta biológica, de cianobactérias dominantes até musgos dominantes. Com o desenvolvimento da crosta subiram carbono orgânico total, azoto e fósforo disponíveis e baixou o pH do solo. Ferro, zinco, chumbo e manganês enriqueceram, enquanto cobre e cádmio baixaram em termos relativos. As bactérias foram sobretudo filtradas por pH e estequiometria de nutrientes e os fungos por cobre e cádmio. As redes bacterianas ficaram mais complexas sob stress metálico sustentado, com interesse directo para restaurar solos contaminados.",
+      "passos": [
+        {
+          "icone": "terra",
+          "rotulo": "Rejeitados nus"
+        },
+        {
+          "icone": "planta",
+          "rotulo": "Cianobactérias pioneiras"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Líquenes e musgos"
+        },
+        {
+          "icone": "sobe",
+          "rotulo": "Nutrientes sobem"
+        }
+      ],
+      "numero": {
+        "valor": "4",
+        "legenda": "estádios de crosta comparados"
+      },
+      "metodos": [
+        "Rejeitados nus e quatro estádios",
+        "Análises físico-químicas do solo",
+        "Sequenciação de amplicões",
+        "Redes de co-ocorrência microbiana"
+      ],
+      "lacunas": [
+        "Como o stress metálico crónico molda a sucessão e a montagem das comunidades ainda está mal resolvido"
+      ],
+      "ideias": [
+        "Testar inoculação sequencial de crostas em rejeitados de minas portuguesas",
+        "Medir fluorescência e metais biodisponíveis em cada estádio de crosta",
+        "Comparar crostas naturais e induzidas em minas abandonadas com cobre e cádmio"
+      ],
+      "autores": "Fang Y, Hu W, Wu Y et al.",
+      "instituicoes": [],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Metal-driven microbial succession and assembly mechanisms in biological soil crusts from mine tailings",
+        "revista": "Applied Soil Ecology",
+        "ano": 2026,
+        "doi": "10.1016/j.apsoil.2026.107680",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-25-1",
       "data": "2026-12-25",
