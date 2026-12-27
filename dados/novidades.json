@@ -1,6 +1,119 @@
 {
-  "atualizado": "2026-12-26",
+  "atualizado": "2026-12-27",
   "itens": [
+    {
+      "id": "2026-12-27-1",
+      "data": "2026-12-27",
+      "tema": "fisiologia",
+      "titulo": "Separação de fases entra na defesa da fotossíntese",
+      "resumo": "Revisão junta regulação endógena e biotecnologia e destaca a separação de fases líquido-líquido sob stress abiótico.",
+      "sintese": "O stress abiótico compromete fortemente a eficiência fotossintética e ameaça a produtividade das culturas. As plantas usam redes reguladoras endógenas para manter a homeostase fotossintética, mas a compreensão sistemática desses mecanismos e do seu aproveitamento biotecnológico continua incompleta. A revisão constrói um enquadramento integrador das estratégias adaptativas endógenas que protegem a fotossíntese. Nesse enquadramento, a separação de fases líquido-líquido ganha destaque como mecanismo molecular emergente na regulação fotossintética induzida por stress. Os autores discutem ainda edição génica, priming e nanomateriais para reforçar essas estratégias e orientar cultivares mais resilientes.",
+      "passos": [
+        {
+          "icone": "calor",
+          "rotulo": "Stress abiótico"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Separação de fases"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Fotossíntese protegida"
+        },
+        {
+          "icone": "ciencia",
+          "rotulo": "Edição e priming"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Revisão da literatura",
+        "Evidência clássica e emergente",
+        "Regulação endógena da fotossíntese",
+        "Edição génica, priming e nanomateriais"
+      ],
+      "lacunas": [
+        "Falta compreensão sistemática dos mecanismos endógenos e do seu aproveitamento biotecnológico"
+      ],
+      "ideias": [
+        "Procurar sinais de separação de fases em briófitas durante dessecação e reidratação",
+        "Ligar fluorescência da clorofila a condensados celulares sob luz flutuante",
+        "Testar priming suave antes de calor e seca em crostas biológicas"
+      ],
+      "autores": "Ren W, Shao C, Ji D et al.",
+      "instituicoes": [
+        "Beijing Forestry University",
+        "Institute of Botany, Chinese Academy of Sciences"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Safeguarding Photosynthesis Under Abiotic Stress: Integrating Endogenous Regulation and Biotechnological Innovations",
+        "revista": "Physiologia Plantarum",
+        "ano": 2026,
+        "doi": "10.1111/ppl.71255",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-27-2",
+      "data": "2026-12-27",
+      "tema": "botanica",
+      "titulo": "Crescer mais não é fotossintetizar melhor com nano-TiO2",
+      "resumo": "Em Raphidocelis subcapitata o maior estímulo de crescimento surgiu a 15 mg por litro mas o Fv/Fm já caía.",
+      "sintese": "Os autores expuseram a microalga verde Raphidocelis subcapitata a nano-dióxido de titânio e avaliaram quatro concentrações chave entre 0,5 e 30 mg por litro. O estímulo máximo de crescimento ocorreu a 15 mg por litro, mas o rendimento quântico máximo do fotossistema II declinou a partir dessa concentração. A proporção de células com maior produção de espécies reactivas de oxigénio subiu em todas as concentrações, sem padrão claro dependente da dose. Peroxidase do ascorbato e catalase desceram nas concentrações intermédias, enquanto a redutase da glutationa subiu a 21 e 30 mg por litro. A metabolómica mostrou reservas de aminoácidos muito alteradas e menos citrato e fumarato, ligando a hormese a reprogramação metabólica e a perturbações redox.",
+      "passos": [
+        {
+          "icone": "aviso",
+          "rotulo": "Nano-TiO2 presente"
+        },
+        {
+          "icone": "sobe",
+          "rotulo": "Crescimento estimulado"
+        },
+        {
+          "icone": "desce",
+          "rotulo": "Fv/Fm cai"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Metabolismo reprogramado"
+        }
+      ],
+      "numero": {
+        "valor": "15 mg/L",
+        "legenda": "concentração de maior estímulo de crescimento"
+      },
+      "metodos": [
+        "Raphidocelis subcapitata",
+        "Nano-dióxido de titânio de 0,5 a 30 mg por litro",
+        "Crescimento, Fv/Fm e stress oxidativo",
+        "Enzimas antioxidantes e metabolómica dirigida"
+      ],
+      "lacunas": [
+        "Os mecanismos fisiológicos e metabólicos da hormese induzida por nanopartículas ainda são mal compreendidos"
+      ],
+      "ideias": [
+        "Repetir o desenho em diatomáceas juntando crescimento, OJIP e metabolómica",
+        "Testar se o estímulo de crescimento esconde dano fotossintético em crostas reidratadas",
+        "Comparar nano-TiO2 com e sem luz ultravioleta em microalgas de água doce"
+      ],
+      "autores": "Slaveykova VI, Traber F, Bakir M et al.",
+      "instituicoes": [
+        "University of Geneva",
+        "University of California, Santa Barbara"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Hormesis in green microalgae exposed to TiO2 nanoparticles: Insights from targeted metabolomics",
+        "revista": "NanoImpact",
+        "ano": 2026,
+        "doi": "10.1016/j.impact.2026.100663",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-26-1",
       "data": "2026-12-26",
