@@ -1,6 +1,118 @@
 {
-  "atualizado": "2026-12-27",
+  "atualizado": "2026-12-28",
   "itens": [
+    {
+      "id": "2026-12-28-1",
+      "data": "2026-12-28",
+      "tema": "fisiologia",
+      "titulo": "Protoplastos fiéis para medir fotossíntese",
+      "resumo": "Protoplastos de Arabidopsis e tabaco reproduziram as condições da folha em fluorescência da clorofila e oxidação do P700.",
+      "sintese": "A fluorescência da clorofila tem sido medida sobretudo em folhas, enquanto estudos mecanísticos usam cloroplastos e tilacóides isolados. Esses sistemas isolados perdem interacções celulares importantes para a fotossíntese. Os autores descrevem protoplastos de Arabidopsis thaliana e Nicotiana tabacum para medir fluorescência lenta e rápida e oxidação do P700. A comparação com folhas indica que o sistema reflecte fielmente as condições in vivo. Mutantes fotossintéticos, inibidores, desacopladores e linhas transgénicas mostraram a versatilidade do método para estudos fundamentais, de mutantes e de stress.",
+      "passos": [
+        {
+          "icone": "folha",
+          "rotulo": "Folha limita mecanismo"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Protoplasto funcional"
+        },
+        {
+          "icone": "sol",
+          "rotulo": "Fluorescência e P700"
+        },
+        {
+          "icone": "ciencia",
+          "rotulo": "Mutantes e inibidores"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Protoplastos de Arabidopsis thaliana e Nicotiana tabacum",
+        "Fluorescência lenta e rápida da clorofila",
+        "Oxidação do P700",
+        "Mutantes, inibidores, desacopladores e transgénicos"
+      ],
+      "lacunas": [
+        "A aplicação de protoplastos a estudos fotossintéticos continua escassa"
+      ],
+      "ideias": [
+        "Adaptar protoplastos de Physcomitrium patens para OJIP e P700 sob dessecação controlada",
+        "Comparar inibidores em protoplastos e tecido inteiro de briófitas reidratadas",
+        "Usar expressão transitória para testar protectores do fotossistema II sem linhas estáveis"
+      ],
+      "autores": "Vicino P, Maradei C, Demarchi M et al.",
+      "instituicoes": [
+        "Universidad Nacional de Rosario",
+        "Heinrich-Heine-University Düsseldorf"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Optimization of the use of plant protoplasts for photosynthetic measurements",
+        "revista": "Plant Science",
+        "ano": 2026,
+        "doi": "10.1016/j.plantsci.2026.113669",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-28-2",
+      "data": "2026-12-28",
+      "tema": "botanica",
+      "titulo": "Duas Erigeron próximas tratam o cádmio de forma distinta",
+      "resumo": "Erigeron philadelphicus manteve melhor o crescimento sob cádmio e usou outra rota de desintoxicação do que Erigeron canadensis.",
+      "sintese": "Os autores cultivaram Erigeron canadensis e Erigeron philadelphicus em vasos num gradiente medido de cádmio no solo entre 0,135 e 147,17 mg por quilograma. No nível mais alto a biomassa total caiu cerca de 40 % nas duas espécies. O crescimento relativo em altura caiu 73,3 % em E. canadensis e apenas 36,1 % em E. philadelphicus. As duas acumularam cádmio, com retenção forte nas raízes no nível máximo, sem serem hiperacumuladoras. A transcriptómica apontou reforço de fenilpropanóides e lignina em E. philadelphicus e desintoxicação ligada a GST e HIPP6 em E. canadensis, com apenas 242 genes diferenciais partilhados.",
+      "passos": [
+        {
+          "icone": "terra",
+          "rotulo": "Cádmio no solo"
+        },
+        {
+          "icone": "planta",
+          "rotulo": "Duas Erigeron próximas"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Desintoxicação distinta"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Crescimento mantido melhor"
+        }
+      ],
+      "numero": {
+        "valor": "≈40 %",
+        "legenda": "queda de biomassa no nível máximo de cádmio"
+      },
+      "metodos": [
+        "Erigeron canadensis e Erigeron philadelphicus em vaso",
+        "Gradiente medido de cádmio no solo",
+        "Crescimento, antioxidantes, lignina e acumulação",
+        "Transcriptómica e metabolómica"
+      ],
+      "lacunas": [
+        "Falta identificar espécies tolerantes com capacidade de acumulação para fitorremediação"
+      ],
+      "ideias": [
+        "Comparar espécies próximas de briófitas sob cádmio sem assumir a mesma rota de desintoxicação",
+        "Juntar fluorescência OJIP e acumulação de cádmio em crostas biológicas de solos contaminados",
+        "Testar lignina e GST como marcadores precoces em plantas de minas portuguesas"
+      ],
+      "autores": "Zhang M, Zhao X, Duan S et al.",
+      "instituicoes": [
+        "Liaodong University"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Comparative physiological, transcriptomic and metabolomic responses to cadmium stress in two closely related Erigeron species",
+        "revista": "Frontiers in Plant Science",
+        "ano": 2026,
+        "doi": "10.3389/fpls.2026.2026371",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-27-1",
       "data": "2026-12-27",
