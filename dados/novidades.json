@@ -1,6 +1,121 @@
 {
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "itens": [
+    {
+      "id": "2026-12-29-1",
+      "data": "2026-12-29",
+      "tema": "fisiologia",
+      "titulo": "Via C4 completa aumenta produção de arroz no campo",
+      "resumo": "Arroz transgénico com a via C4 completa produziu até mais 36 % de sementes em peso no campo, sem ainda concentrar CO2.",
+      "sintese": "Os autores caracterizaram linhas de arroz com o complemento enzimático C4 completo e muita enzima málica dependente de NADP nos cloroplastos da bainha do feixe. Em duas épocas de campo independentes, as plantas produziram até mais 36 % de sementes em peso do que o tipo selvagem, com maior altura e biomassa aérea. As curvas de resposta ao CO2 não mostraram desvio do ponto de compensação, pelo que a via instalada ainda não funcionava como mecanismo concentrador de CO2. As linhas abriram os estomas mais depressa e tiveram maior condutância durante mudanças de irradiância. A eficiência intrínseca do uso da água foi menor em condições controladas, mas a integrada no campo foi mantida, tal como a eficiência do uso do azoto.",
+      "passos": [
+        {
+          "icone": "planta",
+          "rotulo": "Via C4 instalada"
+        },
+        {
+          "icone": "sol",
+          "rotulo": "Luz muda depressa"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Estomas abrem rápido"
+        },
+        {
+          "icone": "sobe",
+          "rotulo": "Mais sementes produzidas"
+        }
+      ],
+      "numero": {
+        "valor": "até +36 %",
+        "legenda": "peso de sementes face ao tipo selvagem"
+      },
+      "metodos": [
+        "Arroz transgénico com via C4 completa",
+        "Ensaios de campo em duas épocas independentes",
+        "Curvas de resposta ao CO2",
+        "Cinética estomática e isótopos estáveis"
+      ],
+      "lacunas": [
+        "A via instalada ainda não funciona como mecanismo concentrador de CO2",
+        "O metabolismo do malato nas células guarda continua pouco valorizado na engenharia C4"
+      ],
+      "ideias": [
+        "Separar ganho por regulação estomática rápida de ganho por concentração de CO2 sob luz flutuante",
+        "Medir fluorescência da clorofila e condutância em simultâneo durante transições rápidas de luz",
+        "Testar se malato nas células guarda explica respostas estomáticas noutras plantas C3"
+      ],
+      "autores": "Danila FR, Lo S-F, Ermakova M et al.",
+      "instituicoes": [
+        "The Australian National University",
+        "National Chung Hsing University",
+        "Monash University"
+      ],
+      "fonte": {
+        "tipo": "preprint",
+        "titulo": "Complete C4 biochemical pathway installation confers field yield gains in transgenic rice",
+        "revista": "bioRxiv",
+        "ano": 2026,
+        "doi": "10.64898/2026.12.21.775953",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-29-2",
+      "data": "2026-12-29",
+      "tema": "botanica",
+      "titulo": "Crosta de Chlorella imobiliza cádmio no sistema solo arroz",
+      "resumo": "Chlorella vulgaris com fertilizante reduziu o cádmio disponível no solo e o cádmio no arroz integral em vasos.",
+      "sintese": "Os autores aplicaram Chlorella vulgaris a solo de arrozal contaminado com cádmio, em cultura de solo e em vasos com arroz. Face a fertilizante químico isolado, Chlorella mais fertilizante aumentou a clorofila do solo em 86,38 % e reduziu o cádmio disponível em 29,37 %. A fracção residual estável do cádmio aumentou 37,44 % e o cádmio no arroz integral caiu 31,25 %. Substâncias poliméricas extracelulares ricas em grupos carboxilo e hidroxilo complexaram cádmio na crosta induzida. A microalga também induziu óxidos de ferro e manganês e minerais carbonatados, ligando melhoria do solo e imobilização do metal.",
+      "passos": [
+        {
+          "icone": "terra",
+          "rotulo": "Cádmio disponível no solo"
+        },
+        {
+          "icone": "planta",
+          "rotulo": "Chlorella forma crosta"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "EPS complexa cádmio"
+        },
+        {
+          "icone": "desce",
+          "rotulo": "Menos cádmio no grão"
+        }
+      ],
+      "numero": {
+        "valor": "−31,25 %",
+        "legenda": "cádmio no arroz integral face a só fertilizante"
+      },
+      "metodos": [
+        "Chlorella vulgaris em cultura de solo",
+        "Vasos com arroz em solo contaminado",
+        "Fracções de cádmio e acumulação no arroz",
+        "SEM, XRD, XPS e FTIR da crosta"
+      ],
+      "lacunas": [
+        "O desempenho em condições de campo continua variável e pouco compreendido"
+      ],
+      "ideias": [
+        "Testar crostas induzidas em solos contaminados medindo fracções de cádmio e não só cádmio total",
+        "Comparar EPS de Chlorella e de crostas naturais com briófitas na complexação de cádmio",
+        "Seguir a libertação de cádmio após secagem e reidratação repetidas da crosta"
+      ],
+      "autores": "Yin X, Zhou W, Wei Z et al.",
+      "instituicoes": [],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Effects of Chlorella on cadmium transformation in the soil-rice system",
+        "revista": "Frontiers in Plant Science",
+        "ano": 2026,
+        "doi": "10.3389/fpls.2026.2029309",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-28-1",
       "data": "2026-12-28",
