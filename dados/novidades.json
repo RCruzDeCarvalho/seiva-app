@@ -1,6 +1,118 @@
 {
-  "atualizado": "2026-12-29",
+  "atualizado": "2026-12-30",
   "itens": [
+    {
+      "id": "2026-12-30-1",
+      "data": "2026-12-30",
+      "tema": "fisiologia",
+      "titulo": "ZnO com ácido húmico protege o fotossistema II sob seca",
+      "resumo": "Em manjericão sob seca induzida por PEG, o compósito de ZnO com ácido húmico manteve pigmentos e ainda aumentou antocianinas e capacidade antioxidante.",
+      "sintese": "Os autores aplicaram por via foliar nanopartículas de ZnO ou um compósito de ZnO com ácido húmico a manjericão sob seca curta induzida por PEG a 20 %. O PEG reduziu a clorofila total em 32 % e os carotenóides em 43 % e fez cair o rendimento efectivo do fotossistema II em 47 %. Ambos os tratamentos com ZnO protegeram os lados dador e aceitador do fotossistema II e apoiaram o transporte de electrões para lá do QA. Com o compósito, os pigmentos ficaram comparáveis aos do controlo e as antocianinas subiram 15,7 % face a só PEG. O compósito também aumentou a actividade antioxidante medida por DPPH e FRAP, efeito que o ZnO sozinho não mostrou nas antocianinas.",
+      "passos": [
+        {
+          "icone": "gota",
+          "rotulo": "Seca por PEG"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "ZnO mais húmico"
+        },
+        {
+          "icone": "raio",
+          "rotulo": "Electrões fluem melhor"
+        },
+        {
+          "icone": "sobe",
+          "rotulo": "Antocianinas aumentam"
+        }
+      ],
+      "numero": {
+        "valor": "+26 %",
+        "legenda": "estabilidade de membrana face a só PEG"
+      },
+      "metodos": [
+        "Ocimum basilicum em hidroponia",
+        "Seca curta com PEG a 20 %",
+        "Aplicação foliar a 50 mg por litro",
+        "Fluorescência PAM e OJIP e P700"
+      ],
+      "lacunas": [
+        "Faltam trocas gasosas para ligar a protecção foliar ao ganho de carbono",
+        "Faltam crescimento biomassa e recuperação pós-stress na planta inteira"
+      ],
+      "ideias": [
+        "Separar efeito do Zn do efeito do ácido húmico com controlos de ácido húmico só e Zn iónico em secagem real do solo",
+        "Medir fluorescência e trocas gasosas em simultâneo durante seca e recuperação em briófitas expostas a ZnO",
+        "Avaliar acumulação de Zn e risco ecotoxicológico antes de propor ZnO como protecção contra seca"
+      ],
+      "autores": "Stefanov MA, Rashkov GD, Borisova PB et al.",
+      "instituicoes": [
+        "Institute of Biophysics and Biomedical Engineering, Bulgarian Academy of Sciences",
+        "Institute of General and Inorganic Chemistry, Bulgarian Academy of Sciences"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Impact of a Zinc Oxide-Humic Acid Composite on the Photosynthetic Apparatus and Antioxidant Responses of Ocimum basilicum L. Under PEG-Induced Drought Stress",
+        "revista": "Plants",
+        "ano": 2027,
+        "doi": "10.3390/plants0004747003",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-30-2",
+      "data": "2026-12-30",
+      "tema": "botanica",
+      "titulo": "Crosta madura filtra a chuva e prende EPS com micorrizas",
+      "resumo": "À medida que a crosta biológica amadurece, a precipitação pesa menos no EPS total e os fungos micorrízicos arbusculares pesam mais na fracção fortemente ligada.",
+      "sintese": "Os autores compararam areia sem crosta e crostas de algas líquenes e musgos em cinco locais de um gradiente natural de precipitação no deserto de Gurbantunggut. Cada tipo foi estudado com fungos micorrízicos arbusculares retidos ou suprimidos e o EPS foi separado em fracções solúvel pouco ligada e fortemente ligada. Na areia sem crosta o EPS total aumentou com a precipitação mas essa resposta enfraqueceu nas crostas de algas e atenuou-se ainda mais nas de líquenes e musgos. Em sentido contrário, o efeito positivo das micorrizas sobre o EPS fortemente ligado fortaleceu-se com o amadurecimento da crosta. Os autores lêem a crosta como um filtro ambiental cuja etapa de desenvolvimento muda o peso da chuva e das simbioses na matriz extracelular.",
+      "passos": [
+        {
+          "icone": "nuvem",
+          "rotulo": "Chuva alimenta EPS"
+        },
+        {
+          "icone": "terra",
+          "rotulo": "Crosta amadurece"
+        },
+        {
+          "icone": "planta",
+          "rotulo": "Micorrizas ligam EPS"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "EPS bem ligado"
+        }
+      ],
+      "numero": {
+        "valor": "0,706 para 0,151",
+        "legenda": "efeito da precipitação no EPS total da areia à crosta de musgo"
+      },
+      "metodos": [
+        "Cinco locais no deserto de Gurbantunggut",
+        "Areia e crostas de algas líquenes e musgos",
+        "Fungos micorrízicos retidos ou suprimidos",
+        "Fracções de EPS e composição química"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Medir EPS fortemente ligado e estabilidade de agregados após ciclos de secagem e reidratação em crostas mediterrânicas",
+        "Separar contribuição do musgo e das hifas micorrízicas com exclusão de hifas e leitura de fluorescência após chuva simulada",
+        "Ligar fracções de EPS à recuperação fotossintética de briófitas depois de pulsos de água de durações distintas"
+      ],
+      "autores": "Xiao Y, Zhang X, Na M et al.",
+      "instituicoes": [],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Biocrust development filters precipitation effects on EPS accumulation while enhancing AMF promotion of tightly bound EPS",
+        "revista": "Geoderma",
+        "ano": 2026,
+        "doi": "10.1016/j.geoderma.2026.118199",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-29-1",
       "data": "2026-12-29",
