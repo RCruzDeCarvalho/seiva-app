@@ -1,6 +1,168 @@
 {
-  "atualizado": "2026-12-30",
+  "atualizado": "2026-12-31",
   "itens": [
+    {
+      "id": "2026-12-31-1",
+      "data": "2026-12-31",
+      "tema": "fisiologia",
+      "titulo": "SlIMP3 protege a fotossíntese do tomate sob stress osmótico",
+      "resumo": "No tomate sob PEG, perder o gene SlIMP3 torna a fotossíntese mais susceptível ao stress osmótico e sobreexpressá-lo melhora a eficiência fotossintética.",
+      "sintese": "Os autores viram que SlIMP3 foi o membro da família INOSITOL MONOPHOSPHATASE mais induzido por stress osmótico com PEG no tomate. As linhas knockout não mostraram fenótipo de crescimento óbvio mas a fotossíntese ficou significativamente mais susceptível ao PEG. Em sentido contrário, a sobreexpressão de SlIMP3 aumentou a tolerância e a eficiência fotossintética. Os mutantes acumularam mais espécies reactivas de oxigénio e as linhas sobreexpressoras acumularam menos, em ligação com diferenças no ascorbato e metabolitos afins. O factor de transcrição SlbZIP51 liga directamente o promotor de SlIMP3 e activa a sua transcrição sob stress osmótico.",
+      "passos": [
+        {
+          "icone": "gota",
+          "rotulo": "Stress osmótico"
+        },
+        {
+          "icone": "ciencia",
+          "rotulo": "SlbZIP51 activa SlIMP3"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Ascorbato protege"
+        },
+        {
+          "icone": "raio",
+          "rotulo": "Menos ROS"
+        }
+      ],
+      "numero": null,
+      "metodos": [
+        "Tomate sob PEG",
+        "Linhas knockout Slimp3",
+        "Linhas com sobreexpressão de SlIMP3",
+        "Fotossíntese ROS e ascorbato"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Procurar homólogos de IMP3 em briófitas e ligá-los à recuperação fotossintética após secagem e reidratação",
+        "Medir fluorescência da clorofila e ascorbato em simultâneo durante stress osmótico e recuperação em musgos",
+        "Testar se a protecção depende do ascorbato com inibição da sua síntese em plantas modelo"
+      ],
+      "autores": "Chen C, Wang YX, Li XX et al.",
+      "instituicoes": [
+        "Heze University",
+        "Shandong Agricultural University"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "INOSITOL MONOPHOSPHATASE 3 enhances tolerance to osmotic stress by protecting photosynthesis under the control of transcription factor SlbZIP51 in tomato",
+        "revista": "Frontiers in Plant Science",
+        "ano": 2026,
+        "doi": "10.3389/fpls.2026.2015211",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-31-2",
+      "data": "2026-12-31",
+      "tema": "botanica",
+      "titulo": "Fluorescência denuncia defesa precoce do trigo à ferrugem",
+      "resumo": "As variedades de trigo mais resistentes à ferrugem da folha alteraram cedo os parâmetros fotossintéticos e as susceptíveis quase não mudaram.",
+      "sintese": "Os autores inocularam plântulas de seis variedades de trigo com esporos de Puccinia triticina, o fungo da ferrugem da folha. Mediram traços de fluorescência da clorofila às 72 e às 240 horas após a inoculação. As variedades mais resistentes mostraram alterações significativas em parâmetros fotossintéticos chave, o que os autores lêem como ajuste metabólico rápido e activação de respostas de defesa. As variedades susceptíveis induziram pouca ou nenhuma alteração nesses parâmetros. O trabalho aponta a fluorescência precoce como janela para distinguir estratégias de defesa dependentes do genótipo.",
+      "passos": [
+        {
+          "icone": "aviso",
+          "rotulo": "Ferrugem inoculada"
+        },
+        {
+          "icone": "tempo",
+          "rotulo": "72 horas depois"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Resistentes reagem"
+        },
+        {
+          "icone": "olho",
+          "rotulo": "Susceptíveis silenciosas"
+        }
+      ],
+      "numero": {
+        "valor": "72 h",
+        "legenda": "primeira leitura após inoculação"
+      },
+      "metodos": [
+        "Seis variedades de trigo",
+        "Inoculação com Puccinia triticina",
+        "Fluorescência da clorofila a",
+        "Leituras às 72 e 240 horas"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Aplicar leituras precoces de fluorescência a briófitas sob stress combinado para separar dano de defesa activa",
+        "Comparar a assinatura de fluorescência às 72 horas com sintomas tardios em painéis de genótipos",
+        "Juntar imagem de fluorescência e trocas gasosas para ver se a reacção é local ou sistémica"
+      ],
+      "autores": "Španić V, Šunić K, Duvnjak J et al.",
+      "instituicoes": [],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Chlorophyll a Fluorescence Reveals Early Defense Responses in Wheat against Leaf Rust (Puccinia triticina)",
+        "revista": "Poljoprivreda",
+        "ano": 2026,
+        "doi": "10.18047/poljo.32.2.6",
+        "url": ""
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2026-12-31-3",
+      "data": "2026-12-31",
+      "tema": "destaque",
+      "titulo": "Modelo de linguagem gera RuBisCO activa",
+      "resumo": "Um modelo de linguagem de proteínas ajustado a RuBisCO bacterianas gerou desenhos novos e três em cinco mostraram actividade catalítica.",
+      "sintese": "Os autores ajustaram o ProtGPT2 a sequências bacterianas de RuBisCO de forma II e geraram mais de 1,7 milhões de candidatos. Filtros sucessivos de sequência estrutura e formação de complexos reduziram o conjunto a cinco desenhos. Três expressaram de forma solúvel e foram cataliticamente activos e dois atingiram números de turnover aparentes comparáveis aos da RuBisCO de Rhodospirillum rubrum. Os três complementaram uma estirpe de Escherichia coli dependente de RuBisCO. A estrutura cristalina do desenho mais activo mostrou o dímero antiparalelo esperado e sobrepôs-se ao modelo previsto com RMSD de 0,4 Å.",
+      "passos": [
+        {
+          "icone": "ciencia",
+          "rotulo": "ProtGPT2 ajustado"
+        },
+        {
+          "icone": "ideia",
+          "rotulo": "Milhões de candidatos"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Três desenhos activos"
+        },
+        {
+          "icone": "sobe",
+          "rotulo": "Actividade tipo natural"
+        }
+      ],
+      "numero": {
+        "valor": "3 de 5",
+        "legenda": "desenhos solúveis e activos"
+      },
+      "metodos": [
+        "ProtGPT2 ajustado a forma II",
+        "Filtros de sequência e estrutura",
+        "Expressão e actividade em Escherichia coli",
+        "Cristalografia de raios X"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Usar os desenhos activos como ponto de partida para evolução dirigida da especificidade para CO2",
+        "Comparar cinética e estabilidade dos desenhos com RuBisCO de cianobactérias de crostas biológicas",
+        "Testar que resíduos gerados são indispensáveis com mutagénese guiada pelo modelo"
+      ],
+      "autores": "Braun AE, Prywes N, Höcker B",
+      "instituicoes": [
+        "Universität Bayreuth",
+        "University of Cambridge"
+      ],
+      "fonte": {
+        "tipo": "preprint",
+        "titulo": "Generation of RuBisCO enzymes with nature-level activity using fine-tuned ProtGPT2",
+        "revista": "bioRxiv",
+        "ano": 2026,
+        "doi": "10.64898/2026.12.22.776181",
+        "url": ""
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-30-1",
       "data": "2026-12-30",
