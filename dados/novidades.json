@@ -1,6 +1,122 @@
 {
-  "atualizado": "2026-12-31",
+  "atualizado": "2027-01-01",
   "itens": [
+    {
+      "id": "2027-01-01-1",
+      "data": "2027-01-01",
+      "tema": "fisiologia",
+      "titulo": "Ginkgo tolera cloreto sem perder fotossíntese",
+      "resumo": "Sob cloreto de cálcio crescente, Ginkgo biloba manteve a fotossíntese e equilibrou o cloreto foliar com potássio e magnésio.",
+      "sintese": "Os autores expuseram plântulas de Chionanthus retusus, Ginkgo biloba e Prunus yedoensis a concentrações crescentes de um descongelante à base de CaCl2 durante 28 dias. O cloreto foliar ficou 4,5 a 9,6 vezes acima do controlo nas três espécies. C. retusus acumulou mais cloreto nas folhas e raízes e perdeu 43 % da fotossíntese líquida no dia 21 sem queda significativa de Fv/Fm. P. yedoensis acumulou menos cloreto foliar mas foi a mais sensível e ambas as espécies morreram após o dia 21. G. biloba manteve a fotossíntese e aumentou potássio e magnésio foliares em montante comparável ao cloreto acumulado em equivalentes de carga.",
+      "passos": [
+        {
+          "icone": "aviso",
+          "rotulo": "CaCl2 crescente"
+        },
+        {
+          "icone": "folha",
+          "rotulo": "Cloreto nas folhas"
+        },
+        {
+          "icone": "ciencia",
+          "rotulo": "Catiões equilibram carga"
+        },
+        {
+          "icone": "arvore",
+          "rotulo": "Ginkgo sobrevive"
+        }
+      ],
+      "numero": {
+        "valor": "−43 %",
+        "legenda": "fotossíntese líquida de C. retusus no dia 21"
+      },
+      "metodos": [
+        "Três espécies de árvores urbanas",
+        "CaCl2 de 1,0 a 4,5 % durante 28 dias",
+        "Trocas gasosas e fluorescência da clorofila",
+        "Cloreto e catiões foliares"
+      ],
+      "lacunas": [],
+      "ideias": [
+        "Medir cloreto, potássio e magnésio em briófitas urbanas expostas a sal de degelo e ligar o balanço iónico à fluorescência",
+        "Comparar Fv/Fm e fotossíntese líquida durante exposição gradual a CaCl2 para separar limitação estomática de dano fotoquímico",
+        "Testar se o verde foliar por imagem antecipa a morte em espécies sensíveis antes da queda de Fv/Fm"
+      ],
+      "autores": "Song W, Jeong SG, Hwang J, Je SM",
+      "instituicoes": [
+        "National Institute of Forest Science"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Species-Specific Physiological and Ionic Responses of Urban Forest Trees to Calcium Chloride",
+        "revista": "Plants",
+        "ano": 2027,
+        "doi": "10.3390/plants0004774440",
+        "url": "https://www.mdpi.com/2223-7747/16/1/98"
+      },
+      "imagem_url": null
+    },
+    {
+      "id": "2027-01-01-2",
+      "data": "2027-01-01",
+      "tema": "botanica",
+      "titulo": "Índices de diatomáceas discordam sob poluição mineira",
+      "resumo": "No rio Oskova, vários índices de diatomáceas responderam à poluição mas as classes de qualidade dependeram muito dos limiares aplicados.",
+      "sintese": "Os autores amostraram diatomáceas bentónicas em 16 locais do rio Oskova em duas campanhas de 2018 e registaram 103 táxones de 42 géneros. A jusante, sólidos suspensos, carência química de oxigénio e nutrientes aumentaram e a riqueza e a diversidade de diatomáceas caíram nos troços poluídos. Temperatura da água, condutividade eléctrica e azoto nítrico associaram-se significativamente à composição das comunidades. Vários índices correlacionaram-se fortemente com variáveis físico-químicas mas a concordância das classes foi geralmente baixa. As razões de qualidade ecológica regionais indicaram estado bom ou elevado a meio e jusante apesar da degradação físico-química marcada.",
+      "passos": [
+        {
+          "icone": "agua",
+          "rotulo": "Efluentes urbanos e mineiros"
+        },
+        {
+          "icone": "celula",
+          "rotulo": "Comunidades mudam"
+        },
+        {
+          "icone": "ciencia",
+          "rotulo": "Índices respondem"
+        },
+        {
+          "icone": "aviso",
+          "rotulo": "Limiares discordam"
+        }
+      ],
+      "numero": {
+        "valor": "103",
+        "legenda": "táxones de diatomáceas em 42 géneros"
+      },
+      "metodos": [
+        "32 amostras em 16 locais",
+        "Duas campanhas em 2018",
+        "17 índices de diatomáceas",
+        "Variáveis físico-químicas e CCA"
+      ],
+      "lacunas": [
+        "Falta validação regional e calibração dos limiares dos índices",
+        "Falta validar as métricas noutros rios com pressões combinadas semelhantes",
+        "É preciso reavaliar a aplicabilidade das razões de qualidade ecológica sob pressões combinadas"
+      ],
+      "ideias": [
+        "Comparar índices de diatomáceas com sólidos suspensos e metais em rios portugueses afectados por minas para testar limiares importados",
+        "Juntar fluorescência de biofilmes bentónicos aos índices taxonómicos para separar resposta fisiológica de mudança de comunidade",
+        "Recalibrar limiares com gradientes locais de partículas e nutrientes antes de usar classes importadas em biomonitorização"
+      ],
+      "autores": "Kamberović J, Stjepanović Z, Džindo M et al.",
+      "instituicoes": [
+        "University of Tuzla",
+        "University of Zagreb",
+        "University of Belgrade"
+      ],
+      "fonte": {
+        "tipo": "artigo",
+        "titulo": "Benthic Diatom Responses to Municipal and Mining Wastewater Pollution: A Comparative Evaluation of Diatom-Based Metrics in the Oskova River (Bosnia and Herzegovina)",
+        "revista": "Diversity",
+        "ano": 2027,
+        "doi": "10.3390/d0004788260",
+        "url": "https://www.mdpi.com/1424-2818/19/1/19"
+      },
+      "imagem_url": null
+    },
     {
       "id": "2026-12-31-1",
       "data": "2026-12-31",
@@ -1737,107 +1853,6 @@
         "revista": "Proceedings of the National Academy of Sciences",
         "ano": 2026,
         "doi": "10.1073/pnas.2536104124",
-        "url": ""
-      },
-      "imagem_url": null
-    },
-    {
-      "id": "2026-12-18-1",
-      "data": "2026-12-18",
-      "tema": "fisiologia",
-      "titulo": "Arbusto do deserto desliga o PSII só enquanto aperta o sol",
-      "resumo": "Em seca e luz forte, Tetraena mongolica baixa o rendimento do PSII ao meio-dia e recupera ao fim do dia, sem deixar de fixar carbono.",
-      "sintese": "Os autores cultivaram plântulas de dois anos ao longo de um gradiente de humidade do solo. Mediram trocas gasosas, curvas de luz e a fluorescência da clorofila (OJIP). A fotossíntese máxima teve um óptimo a meio do gradiente. O Fv/Fm caiu ao meio-dia e recuperou ao fim do dia, com mais dissipação térmica e sem perda de centros de reacção. A fotossíntese líquida manteve-se positiva, e o CO2 intercelular subiu, o que aponta para limitações não estomáticas.",
-      "passos": [
-        {
-          "icone": "sol",
-          "rotulo": "Luz forte e seca"
-        },
-        {
-          "icone": "calor",
-          "rotulo": "Dissipação térmica"
-        },
-        {
-          "icone": "folha",
-          "rotulo": "PSII recupera"
-        }
-      ],
-      "numero": {
-        "valor": "22,7 %",
-        "legenda": "humidade do solo em que a fotossíntese máxima foi mais alta"
-      },
-      "metodos": [
-        "Tetraena mongolica, plântulas de 2 anos",
-        "Gradiente de humidade do solo de 5,5 a 35,7 %",
-        "Trocas gasosas e curvas de luz",
-        "Transientes OJIP de fluorescência da clorofila"
-      ],
-      "lacunas": [],
-      "ideias": [
-        "Comparar esta descida reversível do Fv/Fm com a de briófitas durante a dessecação e a reidratação",
-        "Testar se a dissipação térmica medida por OJIP separa espécies tolerantes de sensíveis num gradiente de seca"
-      ],
-      "autores": "Wei N, Ye X, Cui Q et al.",
-      "instituicoes": [
-        "Institute of Botany, Chinese Academy of Sciences",
-        "University of Chinese Academy of Sciences"
-      ],
-      "fonte": {
-        "tipo": "artigo",
-        "titulo": "Reversible PSII downregulation and low-level carbon assimilation support the persistence of Tetraena mongolica in drought and high-light desert habitats",
-        "revista": "Plant Physiology and Biochemistry",
-        "ano": 2026,
-        "doi": "10.1016/j.plaphy.2026.112059",
-        "url": ""
-      },
-      "imagem_url": null
-    },
-    {
-      "id": "2026-12-18-2",
-      "data": "2026-12-18",
-      "tema": "botanica",
-      "titulo": "Calor antes da seca marca o pinheiro-bravo mais do que o inverso",
-      "resumo": "Em Pinus pinaster, a ordem em que chegam o calor e a seca muda a aclimatação molecular das plântulas.",
-      "sintese": "Os autores expuseram plântulas de duas proveniências a seca seguida de calor e a calor seguido de seca. Seguiram fotossíntese, estado hídrico, pigmentos e dano oxidativo, e ainda o proteoma e o metaboloma. Com calor primeiro, a marca do calor manteve-se e a seca pouco a alterou. Estas plântulas mantiveram o arrefecimento por transpiração e acumularam proteínas de choque térmico e de fotoprotecção. Com seca primeiro, houve mais dano visível e mais enzimas ligadas ao equilíbrio redox.",
-      "passos": [
-        {
-          "icone": "calor",
-          "rotulo": "Calor primeiro"
-        },
-        {
-          "icone": "agua",
-          "rotulo": "Seca depois"
-        },
-        {
-          "icone": "planta",
-          "rotulo": "Marca persiste"
-        }
-      ],
-      "numero": null,
-      "metodos": [
-        "Pinus pinaster, duas proveniências de aridez diferente",
-        "Fotossíntese, pigmentos e dano oxidativo em cinco momentos",
-        "Proteómica e metabolómica integradas"
-      ],
-      "lacunas": [
-        "Os autores defendem que a ordem dos stresses deve ser considerada de forma explícita em estudos de stress combinado"
-      ],
-      "ideias": [
-        "Aplicar o desenho calor-seca e seca-calor a briófitas e medir a recuperação da fluorescência da clorofila",
-        "Ver se a proveniência mais árida de outras espécies também reprograma o metaboloma mais depressa"
-      ],
-      "autores": "López-Hidalgo C, Lamelas L, Pascual J et al.",
-      "instituicoes": [
-        "Biodiversity Research Institute (CSIC-University of Oviedo)",
-        "University of Oviedo",
-        "University of Turku"
-      ],
-      "fonte": {
-        "tipo": "artigo",
-        "titulo": "The order of heat and drought exposure reshapes molecular acclimation in Pinus pinaster",
-        "revista": "Journal of Integrative Plant Biology",
-        "ano": 2026,
-        "doi": "10.1111/jipb.70471",
         "url": ""
       },
       "imagem_url": null
